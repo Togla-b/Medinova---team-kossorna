@@ -150,7 +150,7 @@ Skrivs i slutfasen utifrån granskade resultat.
 ## Nästa steg vecka 1
 
 - [ ] Låt gruppen granska och godkänna utkastet; utse dokumentägare och granskare.
-- [ ] Lägg in lärarens A/E/U-mall och skapa minst två poster av varje typ med ansvarig och nästa steg.
+- [x] Skapa AI-use log och dokumentera vilka AI-förslag som kontrollerats, accepterats eller avvisats.
 - [x] Sammanställ sex faktiska klientfrågor och prioritera tre med motiveringar (gruppens granskning återstår).
 - [ ] Skapa roll-/ansvarsmatris och prioritera tre tillgångar med CIA-konsekvenser.
 - [ ] Skapa redigerbart systemdiagram, två namngivna dataflöden och trust boundaries.
