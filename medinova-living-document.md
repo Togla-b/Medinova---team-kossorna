@@ -1,3 +1,4 @@
+
 # MediNova – Living Document
 
 **Kurs:** ITSX26 · Kurs 3 – Grundläggande IT-säkerhet och Threat Modelling  
@@ -57,61 +58,64 @@ Vi saknar verifierad information om systemens placering och integrationer, var p
 
 ## 3. Klientmöte 2026-12-07
 
-### 1.5 Client Questions – Boiler Room 2026-12-07
+### 3.1 Klientfrågor och prioriteringar
 
-Under klientmötet formulerade gruppen följande frågor för att bättre förstå MediNovas verksamhet, IT-miljö och säkerhetsansvar.
+Följande sex frågor är de frågor som gruppen uppgav att de faktiskt tog med till klientmötet. Tre prioriterades. Frågorna har språkligt förtydligats utan att ändra deras innebörd.
 
 | ID | Klientfråga | Varför behöver vi svaret? | Prioritet |
 |---|---|---|---|
-| Q01 | Vilka digitala tjänster är mest kritiska för att ni ska kunna bedriva vård? | För att veta vilka tjänster som behöver prioriteras och skyddas. | Hög |
-| Q02 | Var lagras patientinformationen och vilka har tillgång till den? | För att förstå hanteringen av känslig information. | Hög |
-| Q03 | Vilka delar av IT-miljön ansvarar den externa IT-leverantören för? | För att förstå ansvarsfördelningen. | Hög |
-| Q04 | Hur påverkas patientvården om journalsystemet eller diagnostikutrustningen slutar fungera? | För att förstå konsekvenserna vid avbrott. | Normal |
-| Q05 | Hur upptäcker och hanterar ni säkerhetsincidenter idag? | För att förstå organisationens befintliga säkerhetskapacitet. | Normal |
-| Q06 | Hur säkerhetskopieras patientinformationen och när testades återställningen senast? | För att förstå möjligheten till återställning. | Normal |
+| Q01 | Var lagras patientinformationen och vilka har tillgång till den? | För att förstå hur känsliga uppgifter lagras och skyddas. | **Hög – prioriterad** |
+| Q02 | Vilka digitala tjänster behövs för att ni ska kunna bedriva vård? | För att förstå vad som är väsentligt för verksamheten och vad som behöver prioriteras. | **Hög – prioriterad** |
+| Q03 | Hur är nätverket uppbyggt? | För att kunna identifiera möjliga sårbarheter och förstå hur system hänger ihop. | **Hög – prioriterad** |
+| Q04 | Vilka delar av verksamhetens IT sköter den externa IT-leverantören? | För att förstå vilka delar av IT-miljön leverantören ansvarar för och hanterar. | Normal |
+| Q05 | Hur transporteras informationen till patientjournalen, exempelvis i klartext eller med TLS? | För att förstå vilket skydd informationen har under överföringen. | Normal |
+| Q06 | Hur upptäcker och hanterar ni säkerhetsincidenter idag? | För att förstå den nuvarande säkerhets- och incidenthanteringskapaciteten. | Normal |
 
-**Prioriterade frågor:** Q01, Q02 och Q03.
+**Prioriterade frågor:** Q01, Q02 och Q03.  
+**Frågeansvariga:** Inte dokumenterade ännu.
 
-**Klientens svar:**
+### 3.2 Klientens svar och verifieringsbehov
 
-- MediNova uppger att de följer patientrelaterade lagar och regler, men specificerade inte vilka.
-- Patienter kan enligt klientrepresentanten endast se sina egna journaler.
-- Microsoft och en aktör från offentlig sektor nämndes som leverantörer.
-
-**Bedömning:**
-
-Klientrepresentanten arbetar inom sälj och kunde inte besvara alla tekniska frågor. Uppgifterna behöver därför verifieras med tekniskt ansvariga eller relevant dokumentation. Obesvarade frågor och osäkerheter dokumenteras i A/E/U-loggen.
-
-**Nästa steg:** Komplettera med ansvariga för frågorna, dokumentera återstående svar och uppdatera relevanta A/E/U-poster.
-
-
-Klientrepresentanten arbetade inom sälj och gav övergripande uppgifter som ännu inte är tekniskt verifierade:
+Klientrepresentanten arbetade inom sälj. Nedanstående är de uppgifter som noterades; de är inte tekniskt verifierade. Anteckningarna räcker inte för att säkert koppla varje svar till en viss fråga.
 
 | ID | Klientuttalande | Vad behöver verifieras? |
 |---|---|---|
-| CS-001 | MediNova följer enligt representanten ”standardlagar för patienter”. | Vilka regler avses och hur visas efterlevnaden? |
-| CS-002 | Patienter kan enligt representanten bara se sina egna journaler. | Hur fungerar och testas behörighetskontrollerna? |
+| CS-001 | MediNova följer enligt representanten ”standardlagar för patienter”. | Vilka regelverk avses och hur verifieras efterlevnad? |
+| CS-002 | Patienter kan enligt representanten bara se sina egna journaler. | Hur fungerar autentisering och auktorisering, och finns verifierbara åtkomstkontroller? |
 | CS-003 | Microsoft uppgavs som leverantör. | Vilka tjänster och ansvarsområden avses? |
 | CS-004 | En leverantör från ”offentliga sektorn” nämndes. | Vilken aktör och vilka tjänster avses? |
 
-**Källkritik:** Ett klientuttalande är evidens för *vad representanten sa*, inte bevis för att tekniska kontroller finns eller fungerar.
+**Källkritisk bedömning:**
+
+Svaren ger vissa upplysningar men flera tekniska frågor kvarstår. Ett klientuttalande är evidens för *vad som sades*, inte ett bevis för att tekniska skydd är implementerade eller fungerar.
+
+**Nästa steg:**
+
+Dokumentera eventuella ytterligare svar i efterhand med källa. För in kvarstående informationsluckor i A/E/U-loggen, utse ansvarig och ange hur varje fråga kan verifieras.
 
 ## 4. Assumptions, Evidence & Unknowns (A/E/U)
 
-Nedanstående poster är ett **förslag** att föra över till lärarens separata A/E/U-mall. ID behöver samordnas med gruppen för att undvika dubbletter.
+Nedanstående är en **preliminär sammanfattning** som ska samordnas med gruppens separata A/E/U-mall. ID ska kontrolleras mot masterloggen för att undvika dubbletter.
+
+Klientuttalanden styrker vad representanten uppgav, inte teknikens faktiska funktion.
 
 | ID | Typ | Påstående / fråga | Källa / grund | Nästa steg |
 |---|---|---|---|---|
-| E-001 | Evidence | MediNova bedriver specialistvård och har cirka 60 medarbetare. | Welcome to MediNova, bild 3 | Länka till briefing |
-| E-002 | Evidence | IT är delvis outsourcad och den interna säkerhetskapaciteten begränsad. | Welcome to MediNova, bild 2–3 | Kartlägg ansvar |
-| A-001 | Assumption | Journalsystemet kan vara en av de mest kritiska tjänsterna. | Preliminär bedömning | Fråga verksamhetsansvarig |
-| A-002 | Assumption | Extern IT-leverantör kan ha administrativa behörigheter. | Delvis outsourcad IT | Begär åtkomst-/ansvarsbeskrivning |
-| U-001 | Unknown | Vilka digitala tjänster är mest kritiska för vården? | Klientfråga | Fråga verksamhetsansvarig |
-| U-002 | Unknown | Var lagras patientinformation och vem kan läsa den? | Klientfråga och CS-002 | Begär system- och behörighetsunderlag |
-| U-003 | Unknown | Vilket ansvar och vilken åtkomst har externa IT-leverantörer? | Klientfråga och CS-003–004 | Begär avtal/ansvarsmatris |
-| U-004 | Unknown | Hur upptäcks och hanteras säkerhetsincidenter? | Klientfråga | Fråga IT-/säkerhetsansvarig |
+| E-001 | Evidence | MediNova bedriver specialistvård och har cirka 60 medarbetare. | Welcome to MediNova, bild 3 | Hänvisa till briefingen |
+| E-002 | Evidence | IT är delvis outsourcad och den interna säkerhetskapaciteten är begränsad. | Welcome to MediNova, bild 2–3 | Kartlägg ansvar |
+| E-003 | Evidence (klientuttalande) | Representanten uppgav att patienter endast kan se sina egna journaler. | Klientmöte 2026-12-07, CS-002 | Verifiera med behörighetsunderlag |
+| E-004 | Evidence (klientuttalande) | Representanten nämnde Microsoft och en aktör från offentlig sektor som leverantörer. | Klientmöte 2026-12-07, CS-003–004 | Identifiera tjänster och leverantörer |
+| A-001 | Assumption | Journalsystemet kan vara en av verksamhetens mest kritiska tjänster. | Preliminär bedömning | Fråga verksamhetsansvarig |
+| A-002 | Assumption | Den externa IT-leverantören kan ha administrativa behörigheter. | Delvis outsourcad IT | Begär åtkomst-/ansvarsbeskrivning |
+| U-001 | Unknown | Var lagras patientinformationen och vilka har åtkomst? | Q01 / CS-002 | Begär informations- och behörighetsunderlag |
+| U-002 | Unknown | Vilka digitala tjänster är nödvändiga för att bedriva vård? | Q02 | Fråga verksamhetsansvarig |
+| U-003 | Unknown | Hur är nätverket uppbyggt? | Q03 | Begär nätverks-/systemöversikt |
+| U-004 | Unknown | Vilka delar av IT-miljön sköter extern IT-leverantör? | Q04 / CS-003–004 | Begär ansvarsmatris och avtal |
+| U-005 | Unknown | Hur skyddas information när den transporteras till patientjournalen? Används TLS eller annan lösning? | Q05 | Begär dataflödes- och teknisk dokumentation |
+| U-006 | Unknown | Hur upptäcker och hanterar MediNova säkerhetsincidenter idag? | Q06 | Fråga IT-/säkerhetsansvarig |
+| U-007 | Unknown | Vilka patientrelaterade lagar och krav avses och hur följs de? | CS-001 | Verifiera mot officiella källor och dokumenterade rutiner |
 
-**Arbetsregel:** I A/E/U-mallen ska även ägare, säkerhetsgrad, status, datum, kopplingar och verifieringssteg fyllas i. Historiken ska bevaras.
+**Arbetsregel:** I lärarens A/E/U-mall ska varje post också ha ägare, säkerhetsgrad, status, datum, koppling och verifieringsmetod. Historiken ska bevaras även när ett antagande avfärdas eller en fråga besvaras.
 
 ## 5. Threat Analysis
 
@@ -159,7 +163,7 @@ Skrivs i slutfasen utifrån granskade resultat.
 
 - [ ] Låt gruppen granska och godkänna utkastet; utse dokumentägare och granskare.
 - [ ] Lägg in lärarens A/E/U-mall och skapa minst två poster av varje typ med ansvarig och nästa steg.
-- [ ] Sammanställ minst sex klientfrågor och prioritera tre med motiveringar.
+- [x] Sammanställ sex faktiska klientfrågor och prioritera tre med motiveringar (gruppens granskning återstår).
 - [ ] Skapa roll-/ansvarsmatris och prioritera tre tillgångar med CIA-konsekvenser.
 - [ ] Skapa redigerbart systemdiagram, två namngivna dataflöden och trust boundaries.
 - [ ] Skapa working agreement, sprintmål, task board och Definition of Done.
