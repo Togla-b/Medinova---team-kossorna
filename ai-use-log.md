@@ -3,7 +3,7 @@
 
 **Kurs:** Kurs 3 – MediNova  
 **Datum:** 2026-12-07  
-**Ansvarig:** Kossorna  
+**Ansvarig:** Gabriel  
 **AI-verktyg:** ChatGPT
 
 ## AI-001 – Kursmaterial
