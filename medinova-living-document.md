@@ -95,27 +95,18 @@ Dokumentera eventuella ytterligare svar i efterhand med källa. För in kvarstå
 
 ## 4. Assumptions, Evidence & Unknowns (A/E/U)
 
-Nedanstående är en **preliminär sammanfattning** som ska samordnas med gruppens separata A/E/U-mall. ID ska kontrolleras mot masterloggen för att undvika dubbletter.
 
-Klientuttalanden styrker vad representanten uppgav, inte teknikens faktiska funktion.
+## 4. Assumptions, Evidence & Unknowns (A/E/U)
 
-| ID | Typ | Påstående / fråga | Källa / grund | Nästa steg |
-|---|---|---|---|---|
-| E-001 | Evidence | MediNova bedriver specialistvård och har cirka 60 medarbetare. | Welcome to MediNova, bild 3 | Hänvisa till briefingen |
-| E-002 | Evidence | IT är delvis outsourcad och den interna säkerhetskapaciteten är begränsad. | Welcome to MediNova, bild 2–3 | Kartlägg ansvar |
-| E-003 | Evidence (klientuttalande) | Representanten uppgav att patienter endast kan se sina egna journaler. | Klientmöte 2026-12-07, CS-002 | Verifiera med behörighetsunderlag |
-| E-004 | Evidence (klientuttalande) | Representanten nämnde Microsoft och en aktör från offentlig sektor som leverantörer. | Klientmöte 2026-12-07, CS-003–004 | Identifiera tjänster och leverantörer |
-| A-001 | Assumption | Journalsystemet kan vara en av verksamhetens mest kritiska tjänster. | Preliminär bedömning | Fråga verksamhetsansvarig |
-| A-002 | Assumption | Den externa IT-leverantören kan ha administrativa behörigheter. | Delvis outsourcad IT | Begär åtkomst-/ansvarsbeskrivning |
-| U-001 | Unknown | Var lagras patientinformationen och vilka har åtkomst? | Q01 / CS-002 | Begär informations- och behörighetsunderlag |
-| U-002 | Unknown | Vilka digitala tjänster är nödvändiga för att bedriva vård? | Q02 | Fråga verksamhetsansvarig |
-| U-003 | Unknown | Hur är nätverket uppbyggt? | Q03 | Begär nätverks-/systemöversikt |
-| U-004 | Unknown | Vilka delar av IT-miljön sköter extern IT-leverantör? | Q04 / CS-003–004 | Begär ansvarsmatris och avtal |
-| U-005 | Unknown | Hur skyddas information när den transporteras till patientjournalen? Används TLS eller annan lösning? | Q05 | Begär dataflödes- och teknisk dokumentation |
-| U-006 | Unknown | Hur upptäcker och hanterar MediNova säkerhetsincidenter idag? | Q06 | Fråga IT-/säkerhetsansvarig |
-| U-007 | Unknown | Vilka patientrelaterade lagar och krav avses och hur följs de? | CS-001 | Verifiera mot officiella källor och dokumenterade rutiner |
+Vi dokumenterar fakta, antaganden och informationsluckor i vår separata A/E/U-logg.
 
-**Arbetsregel:** I lärarens A/E/U-mall ska varje post också ha ägare, säkerhetsgrad, status, datum, koppling och verifieringsmetod. Historiken ska bevaras även när ett antagande avfärdas eller en fråga besvaras.
+Loggen innehåller källor, verifieringsbehov, prioriteringar och nästa steg.
+
+Se vår [A/E/U-logg](assumptions-evidence-unknowns.md).
+
+Loggen uppdateras när vi får ny information från MediNova.
+
+Viktiga förändringar och slutsatser förs sedan in i Living Document.
 
 ## 5. Threat Analysis
 
