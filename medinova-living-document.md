@@ -95,9 +95,6 @@ Dokumentera eventuella ytterligare svar i efterhand med källa. För in kvarstå
 
 ## 4. Assumptions, Evidence & Unknowns (A/E/U)
 
-
-## 4. Assumptions, Evidence & Unknowns (A/E/U)
-
 Vi dokumenterar fakta, antaganden och informationsluckor i vår separata A/E/U-logg.
 
 Loggen innehåller källor, verifieringsbehov, prioriteringar och nästa steg.
