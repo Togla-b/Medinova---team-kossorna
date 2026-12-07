@@ -57,6 +57,34 @@ Vi saknar verifierad information om systemens placering och integrationer, var p
 
 ## 3. Klientmöte 2026-12-07
 
+### 1.5 Client Questions – Boiler Room 2026-12-07
+
+Under klientmötet formulerade gruppen följande frågor för att bättre förstå MediNovas verksamhet, IT-miljö och säkerhetsansvar.
+
+| ID | Klientfråga | Varför behöver vi svaret? | Prioritet |
+|---|---|---|---|
+| Q01 | Vilka digitala tjänster är mest kritiska för att ni ska kunna bedriva vård? | För att veta vilka tjänster som behöver prioriteras och skyddas. | Hög |
+| Q02 | Var lagras patientinformationen och vilka har tillgång till den? | För att förstå hanteringen av känslig information. | Hög |
+| Q03 | Vilka delar av IT-miljön ansvarar den externa IT-leverantören för? | För att förstå ansvarsfördelningen. | Hög |
+| Q04 | Hur påverkas patientvården om journalsystemet eller diagnostikutrustningen slutar fungera? | För att förstå konsekvenserna vid avbrott. | Normal |
+| Q05 | Hur upptäcker och hanterar ni säkerhetsincidenter idag? | För att förstå organisationens befintliga säkerhetskapacitet. | Normal |
+| Q06 | Hur säkerhetskopieras patientinformationen och när testades återställningen senast? | För att förstå möjligheten till återställning. | Normal |
+
+**Prioriterade frågor:** Q01, Q02 och Q03.
+
+**Klientens svar:**
+
+- MediNova uppger att de följer patientrelaterade lagar och regler, men specificerade inte vilka.
+- Patienter kan enligt klientrepresentanten endast se sina egna journaler.
+- Microsoft och en aktör från offentlig sektor nämndes som leverantörer.
+
+**Bedömning:**
+
+Klientrepresentanten arbetar inom sälj och kunde inte besvara alla tekniska frågor. Uppgifterna behöver därför verifieras med tekniskt ansvariga eller relevant dokumentation. Obesvarade frågor och osäkerheter dokumenteras i A/E/U-loggen.
+
+**Nästa steg:** Komplettera med ansvariga för frågorna, dokumentera återstående svar och uppdatera relevanta A/E/U-poster.
+
+
 Klientrepresentanten arbetade inom sälj och gav övergripande uppgifter som ännu inte är tekniskt verifierade:
 
 | ID | Klientuttalande | Vad behöver verifieras? |
