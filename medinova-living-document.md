@@ -160,4 +160,10 @@ Skrivs i slutfasen utifrån granskade resultat.
 - [ ] Skapa working agreement, sprintmål, task board och Definition of Done.
 - [ ] Skapa AI-use log och dokumentera vilka AI-förslag som kontrollerats, accepterats eller avvisats.
 
-**AI-use note:** ChatGPT har hjälpt till att strukturera detta första utkast utifrån kursunderlag och anteckningar från klientmötet. Gruppen ansvarar för kontroll av uppgifterna och dokumenterar beslut om vad som behålls eller ändras.
+
+## AI-användning
+
+AI-användningen dokumenteras i vår separata
+[AI-use log](ai-use-log.md).
+
+Alla AI-förslag granskas mot kursmaterial och kända klientuppgifter innan de används.
