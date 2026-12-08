@@ -66,7 +66,7 @@ Genom att skriva mitt namn godkänner jag detta working agreement.
 
 | Namn | Datum |
 |---|---|
-|Gabriel Trpkoski |2026-12-08 |
+|Gabriel|2026-12-08 |
 |Algot Borgnér |2026-12-08 |
 | | |
 | | |
