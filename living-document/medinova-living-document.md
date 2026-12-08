@@ -161,6 +161,10 @@ Skrivs i slutfasen utifrån granskade resultat.
 ## AI-användning
 
 AI-användningen dokumenteras i vår separata
-[AI-use log](ai-use-log.md).
+[AI-use log](../Ai/ai-use-log.md).
 
 Alla AI-förslag granskas mot kursmaterial och kända klientuppgifter innan de används.
+
+## Team
+
+Se vårt [Working Agreement](../Team/working-agreement.md).
