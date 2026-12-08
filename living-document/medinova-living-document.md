@@ -160,10 +160,7 @@ Skrivs i slutfasen utifrån granskade resultat.
 
 ## AI-användning
 
-AI-användningen dokumenteras i vår separata
-[AI-use log](../Ai/ai-use-log.md).
-
-Alla AI-förslag granskas mot kursmaterial och kända klientuppgifter innan de används.
+AI-användningen dokumenteras i mappen [Ai](../Ai/). Varje gruppmedlem har en egen mapp där hen fyller i sin egen AI-use log.
 
 ## Team
 

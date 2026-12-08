@@ -9,12 +9,12 @@
 
 | Namn | GitHub-namn | Ansvarsområde | Vald professionell roll |
 |---|---|---|---|
-|Algot|Togla-b|inte tilldelat än|Advisor|
-|Gabriel|Gabbe17|inte tilldelat än|SOC Analyst|
-|martin|Martin-predovan|inte tilldelat än|GRC/process|
-|Rasmus|Rasmus|inte tilldelat än|InfoSec|
-|Kareem|Kareem12341|inte tilldelat än|inte tilldelat än|
-|Andre|andre-chas|inte tilldelat än|inte tilldelat än|
+| Algot | Togla-b | inte tilldelat än | Advisor |
+| Gabriel | Gabbe17 | inte tilldelat än | SOC Analyst |
+| Martin | Martin-predovan | inte tilldelat än | GRC/process |
+| Rasmus | Rasmus | inte tilldelat än | InfoSec |
+| Kareem | Kareem12341 | inte tilldelat än | inte tilldelat än |
+| Andre | andre-chas | inte tilldelat än | inte tilldelat än |
 
 ## 2. Kommunikation
 
@@ -45,7 +45,7 @@
 - Vi följer kursens regler för AI ("AI i kursen").
 - AI-förslag är inte evidens och verifieras mot case, kursmaterial och officiella källor.
 - Inga verkliga personuppgifter, inloggningsuppgifter eller skyddsvärd data matas in i AI-verktyg.
-- All kursrelevant AI-användning dokumenteras i [AI-use log](../Ai/ai-use-log.md) med accept/reject.
+- All kursrelevant AI-användning dokumenteras med accept/reject i [Ai](../Ai/). Varje medlem skriver i sin egen mapp.
 
 ## 7. Kvalitet – Definition of Done
 
@@ -66,9 +66,9 @@ Genom att skriva mitt namn godkänner jag detta working agreement.
 
 | Namn | Datum |
 |---|---|
-|Gabriel|2026-12-08|
-|Algot|2026-12-08|
-|Martin|2026-12-08|
+| Gabriel | 2026-12-08 |
+| Algot | 2026-12-08 |
+| Martin | 2026-12-08 |
 | | |
 | | |
 | | |
