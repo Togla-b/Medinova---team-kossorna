@@ -9,12 +9,12 @@
 
 | Namn | GitHub-namn | Ansvarsområde | Vald professionell roll |
 |---|---|---|---|
-|Algot||inte tilldelat än|inte tilldelat än|
-|Gabriel||inte tilldelat än|inte tilldelat än|
-|Martin||inte tilldelat än|inte tilldelat än|
-|Rasmus||inte tilldelat än|inte tilldelat än|
-|Kareem||inte tilldelat än|inte tilldelat än|
-|Andre||inte tilldelat än|inte tilldelat än|
+|Algot|Togla-b|inte tilldelat än|Advisor|
+|Gabriel|Gabbe17|inte tilldelat än|SOC Analyst|
+|martin|Martin-predovan|inte tilldelat än|GRC/process|
+|Rasmus|Rasmus|inte tilldelat än|InfoSec|
+|Kareem|Kareem12341|inte tilldelat än|inte tilldelat än|
+|Andre|andre-chas|inte tilldelat än|inte tilldelat än|
 
 ## 2. Kommunikation
 
@@ -70,5 +70,5 @@ Genom att skriva mitt namn godkänner jag detta working agreement.
 | | |
 | | |
 | | |
-|||
-|||
+| | |
+| | |
