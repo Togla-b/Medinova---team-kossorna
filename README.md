@@ -1,1 +1,32 @@
-# Medinova---team-kossorna
+# MediNova – Team Kossorna
+
+Grupprepo för ITSX26 · Kurs 3 – Grundläggande IT-säkerhet och threat modelling.
+
+## Om projektet
+Vi agerar säkerhetsteam åt MediNova, en fiktiv svensk specialistvårdgivare med cirka 60 medarbetare. Målet är att förstå verksamheten, systemen och riskerna *innan* vi rekommenderar säkerhetsåtgärder.
+
+## Team
+| Namn | GitHub |
+|---|---|
+| Algot | |
+| Gabriel | |
+| Martin | |
+| Rasmus | |
+| Kareem | |
+| Andre | |
+
+## Struktur
+| Mapp | Innehåll |
+|---|---|
+| [Living-document/](Living-document/) | Living Document och A/E/U-logg |
+| [Ai/](Ai/) | AI-use logs, en per person |
+| [Team/](Team/) | Working Agreement |
+
+Task board: *(länk till GitHub Projects)*
+
+## Status just nu (vecka 1)
+- [x] Repo, Living Document, A/E/U-logg och AI-use log startade
+- [x] Sex klientfrågor formulerade, tre prioriterade
+- [x] Working Agreement påbörjat
+- [ ] Varje medlem har valt en professionell roll
+- [x] Verifieringsplan för minst ett antagande
