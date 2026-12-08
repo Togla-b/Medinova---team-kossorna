@@ -36,6 +36,21 @@ Klientens muntliga uppgifter är evidens för vad som har sagts, men inte automa
 
 **Status:** Båda antagandena är öppna och behöver verifieras.
 
+### Verifieringsplan A-002
+
+**Antagande:** Den externa IT-leverantören kan ha administrativa behörigheter.
+
+| Steg | Vad | Från vem / hur |
+|---|---|---|
+| 1 | Begär dokumentation om administrativa behörigheter (avtal, behörighetsbeskrivning) | MediNovas IT-ansvarig, i andra hand IT-leverantören |
+| 2 | Kontrollera i dokumentationen om leverantören har adminbehörighet och i så fall vilka konton/personer | Granskning av dokumenten |
+| 3 | Testa/kontrollera i systemet att behörigheterna stämmer med dokumentationen | Behörighetsgranskning i systemet |
+
+**Verifierat om:** dokumentation och systemkontroll visar att leverantören har administrativa behörigheter.
+**Avfärdat om:** dokumentation och systemkontroll visar att leverantören saknar administrativa behörigheter.
+
+**Källkritik:** Uppgifter från klientens säljrepresentant räcker inte som evidens för tekniska behörigheter.
+
 ## 3. Unknowns – Vad behöver vi veta?
 
 | ID | Informationslucka | Koppling | Prioritet | Nästa steg |
