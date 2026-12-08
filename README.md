@@ -8,12 +8,12 @@ Vi agerar säkerhetsteam åt MediNova, en fiktiv svensk specialistvårdgivare me
 ## Team
 | Namn | GitHub |
 |---|---|
-| Algot | |
-| Gabriel | |
-| Martin | |
-| Rasmus | |
-| Kareem | |
-| Andre | |
+| Algot | Togla-b |
+| Gabriel | Gabbe17 |
+| Martin | Martin-predovan |
+| Rasmus | Rasmus |
+| Kareem | Kareem12341 |
+| Andre | andre-chas |
 
 ## Struktur
 | Mapp | Innehåll |
