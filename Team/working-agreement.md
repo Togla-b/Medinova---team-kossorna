@@ -70,5 +70,5 @@ Genom att skriva mitt namn godkänner jag detta working agreement.
 | Algot | 2026-12-08 |
 | Martin | 2026-12-08 |
 | Andre | 2026-12-09 |
-| | |
+| Rasmus | 2026-12-09 |
 | | |
