@@ -67,6 +67,24 @@ Betaltjänster och kontakten med Försäkringskassan bedöms ha lägre omedelbar
 Prioriteringen är preliminär och behöver verifieras med MediNova.
 
 
+### 1.4 Konsekvenser och skydd för kritiska tillgångar
+
+| Kritisk tillgång | Exempel om något händer | Vad behöver vi kontrollera? |
+|---|---|---|
+| Patientjournaler och medicinska data | Obehöriga får tillgång till patientinformation eller journalerna blir otillgängliga. | Behörighetskontroller, åtkomstloggar, säkerhetskopiering och återställning. |
+| Diagnostiksystem och provsvar | Provsvar ändras felaktigt eller går inte att komma åt. | Spårbarhet, kontroll av riktighet och reservrutiner. |
+| Patientportal och bokningssystem | Portalen slutar fungera och patienter kan inte boka tider eller kontakta vården. | Säker inloggning, alternativa bokningsrutiner och återställning. |
+| IT-infrastruktur, nätverk och Microsoft 365 | Ett användarkonto kapas eller viktiga system blir otillgängliga. | Åtkomstkontroller, övervakning och incidenthantering. |
+| Betaltjänster och Försäkringskassan | Betalningar eller intyg kan inte hanteras. | Skydd av personuppgifter, reservrutiner och uppföljning. |
+
+**Bedömning:**
+
+Exemplen beskriver möjliga konsekvenser, inte bekräftade incidenter hos MediNova.
+
+Team Kossorna behöver undersöka vilka säkerhetskontroller och reservrutiner som redan finns och om de har testats.
+
+Den externa IT-leverantörens påstående om att systemen är säkra behöver verifieras innan vi kan dra slutsatser.
+
 
 ## 2. System Overview
 
