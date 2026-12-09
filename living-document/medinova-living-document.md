@@ -33,17 +33,18 @@ Kända tjänster och beroenden i kursens klientbriefing är patientportal, elekt
 Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är **inte** en verifierad systemarkitektur.
 
 
+
 ### 1.3 Kritiska tillgångar – prioritering
 
 Vi har identifierat fem viktiga tillgångar hos MediNova och rangordnat dem utifrån deras betydelse för verksamheten och patientsäkerheten.
 
 | Prioritet | Kritisk tillgång | Motivering |
 |---|---|---|
-| 1 | Patientjournaler och medicinska data | Kritiska för patientsäkerheten. Felaktig, läckt eller otillgänglig information kan påverka vården direkt. |
-| 2 | Diagnostiksystem och provsvar | Felaktiga eller otillgängliga provsvar kan påverka medicinska beslut och försena vården. |
-| 3 | Patientportal och bokningssystem | Viktiga för patientkontakt, tidsbokningar och tillgång till vårdtjänster. |
-| 4 | IT-infrastruktur och nätverk | Nödvändiga för att systemen ska fungera och kunna kommunicera med varandra. |
-| 5 | Externa administrativa tjänster | Microsoft 365 och betaltjänster behövs för kommunikation, betalningar och administration. |
+| 1-Hög | Patientjournaler och medicinska data | Kritiska för patientsäkerheten. Felaktig, läckt eller otillgänglig information kan påverka vården direkt. |
+| 2-Hög | Diagnostiksystem och provsvar | Felaktiga eller otillgängliga provsvar kan påverka medicinska beslut och försena vården. |
+| 3-Hög | Patientportal och bokningssystem | Viktiga för patientkontakt, tidsbokningar och tillgång till vårdtjänster. |
+| 4-Medel | IT-infrastruktur, nätverk och Microsoft 365 | Viktiga för kommunikation, drift och åtkomst till verksamhetens system. |
+| 5-Låg | Betaltjänster och Försäkringskassan | Viktiga för betalningar, intyg och administration, men bedöms ha lägre direkt påverkan på vården vid kortare avbrott. |
 
 ### CIA-bedömning
 
@@ -52,16 +53,19 @@ Vi har identifierat fem viktiga tillgångar hos MediNova och rangordnat dem utif
 | Patientjournaler och medicinska data | Hög | Hög | Hög |
 | Diagnostiksystem och provsvar | Hög | Hög | Hög |
 | Patientportal och bokningssystem | Hög | Hög | Hög |
-| IT-infrastruktur och nätverk | Medel | Hög | Hög |
-| Externa administrativa tjänster | Medel | Hög | Medel |
+| IT-infrastruktur, nätverk och Microsoft 365 | Hög | Hög | Hög |
+| Betaltjänster och Försäkringskassan | Hög | Hög | Låg* |
+
+*Låg tillgänglighetsprioritet avser ett kortare avbrott, inte låga säkerhetskrav. Tjänsterna kan hantera känsliga personuppgifter och betalningsinformation.
 
 ### Slutsats
 
-Vi prioriterar patientjournaler, diagnostiksystem och patientportal högst eftersom dessa har stor betydelse för patientsäkerheten och verksamhetens förmåga att bedriva vård.
+Vi prioriterar patientjournaler, diagnostiksystem och patientportal högst eftersom dessa har störst direkt betydelse för patientsäkerheten.
 
-Prioriteringen och CIA-bedömningen är preliminära och baseras på den information vi hittills fått från MediNova.
+Betaltjänster och kontakten med Försäkringskassan bedöms ha lägre omedelbar påverkan vid kortare avbrott, men är fortfarande viktiga för verksamheten.
 
-Systemberoenden, informationsinnehåll och befintliga säkerhetskontroller behöver undersökas innan bedömningen kan fastställas.
+Prioriteringen är preliminär och behöver verifieras med MediNova.
+
 
 
 ## 2. System Overview
