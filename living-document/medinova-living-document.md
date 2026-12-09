@@ -85,6 +85,16 @@ Team Kossorna behöver undersöka vilka säkerhetskontroller och reservrutiner s
 
 Den externa IT-leverantörens påstående om att systemen är säkra behöver verifieras innan vi kan dra slutsatser.
 
+### 1.5 Roll- och ansvarsmatris – preliminär
+
+| Tillgång / risk | SOC | InfoSec Officer | GRC | Advisor |
+|---|---|---|---|---|
+| Patientjournaler och medicinska data | Upptäcker obehörig åtkomst | Ansvarar | Kontrollerar efterlevnad (patientdatalagen) | Föreslår åtgärder till ledningen |
+| Diagnostiksystem och provsvar | Upptäcker avvikelser | Ansvarar | Kontrollerar spårbarhet och riktighet | Föreslår åtgärder till ledningen |
+| Patientportal och bokningssystem | Upptäcker incidenter och avbrott | Ansvarar | Kontrollerar rutiner (vårdgarantin) | Föreslår åtgärder till ledningen |
+| GenAI-användning och extern IT-leverantör | Övervakar datatrafik ut från nätverket | Äger AI-policyn för hela organisationen | Kartlägger nuläget | Ger råd till ledningen (policy, leverantörskrav) |
+
+Matrisen är preliminär och bygger på rollerna i workshopens jobbannonser (workshop 2026-12-09).
 
 ## 2. System Overview
 
@@ -196,10 +206,9 @@ Skrivs i slutfasen utifrån granskade resultat.
 - [ ] Låt gruppen granska och godkänna utkastet; utse dokumentägare och granskare.
 - [x] Skapa AI-use log och dokumentera vilka AI-förslag som kontrollerats, accepterats eller avvisats.
 - [x] Sammanställ sex faktiska klientfrågor och prioritera tre med motiveringar (gruppens granskning återstår).
-- [ ] Skapa roll-/ansvarsmatris och prioritera tre tillgångar med CIA-konsekvenser.
+- [x] Skapa roll-/ansvarsmatris och prioritera tre tillgångar med CIA-konsekvenser.
 - [ ] Skapa redigerbart systemdiagram, två namngivna dataflöden och trust boundaries.
 - [ ] Skapa working agreement, sprintmål, task board och Definition of Done.
-- [ ] Skapa AI-use log och dokumentera vilka AI-förslag som kontrollerats, accepterats eller avvisats.
 
 
 ## AI-användning

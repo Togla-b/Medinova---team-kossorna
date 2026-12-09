@@ -26,6 +26,9 @@ Klientens muntliga uppgifter är evidens för vad som har sagts, men inte automa
 | E-002 | MediNova har delvis outsourcad IT och begränsad intern säkerhetskapacitet. | Welcome to MediNova, slide 2–3 | Hög | Kartlägg ansvarsfördelning |
 | E-003 | Klientrepresentanten uppgav att patienter endast kan se sina egna journaler. | Klientmöte 2026-12-07, CS-002 | Medel för uttalandet, ej tekniskt verifierat | Kontrollera behörigheterna |
 | E-004 | Klientrepresentanten nämnde Microsoft och en aktör från offentlig sektor som leverantörer. | Klientmöte 2026-12-07, CS-003–004 | Medel för uttalandet, detaljer okända | Identifiera leverantörerna |
+| E-005 | Personalen har använt gratisversioner av GenAI-verktyg (t.ex. ChatGPT) i cirka 3 år, okontrollerat. | Klientrepresentant, workshop 2026-12-09 | Medel för uttalandet | Kartlägg omfattning och användning |
+| E-006 | Personal har fått ett meddelande som uppmanade dem att skicka något till sin chef. Personalen var osäker på om de skulle lyda. | Klientrepresentant, workshop 2026-12-09 | Medel för uttalandet | Ta reda på meddelandets innehåll |
+| E-007 | MediNova är verksamma i Skåne, Västra Götaland och södra Stockholm, syns på 1177 och är kopplade till Försäkringskassan. | Klientrepresentant, workshop 2026-12-09 | Medel för uttalandet | Kartlägg externa beroenden |
 
 ## 2. Assumptions – Vad antar vi?
 
@@ -33,6 +36,8 @@ Klientens muntliga uppgifter är evidens för vad som har sagts, men inte automa
 |---|---|---|---|---|---|
 | A-001 | Journalsystemet kan vara en av verksamhetens mest kritiska tjänster. | Preliminär bedömning utifrån verksamheten | Låg | Felaktig prioritering av tillgångar | Fråga verksamhetsansvarig |
 | A-002 | Den externa IT-leverantören kan ha administrativa behörigheter. | Delvis outsourcad IT | Låg | Felaktig bild av ansvar och åtkomst | Begär avtal och behörighetsbeskrivning |
+| A-003 | IT-leverantörens påstående att systemen är säkra stämmer. | Kundens initiala uttalande | Låg | Falsk trygghet, oupptäckta sårbarheter | Begär säkerhetsdokumentation och granska kontroller |
+| A-004 | Meddelandet till personalen var ett phishingförsök. | Beskrivning av meddelandet | Medel | Felaktig bild av hotbilden | Granska meddelandet (avsändare, innehåll) |
 
 **Status:** Båda antagandena är öppna och behöver verifieras.
 
@@ -62,6 +67,9 @@ Klientens muntliga uppgifter är evidens för vad som har sagts, men inte automa
 | U-005 | Hur skyddas information vid överföring till patientjournalen, exempelvis med TLS? | Q05 | Normal | Begär dataflödes- och teknisk dokumentation |
 | U-006 | Hur upptäcker och hanterar MediNova säkerhetsincidenter idag? | Q06 | Normal | Fråga säkerhetsansvarig |
 | U-007 | Vilka patientrelaterade lagar och krav avses och hur följs de? | CS-001 | Normal | Granska officiella rättskällor och rutiner |
+| U-008 | Vilken data, även patientdata, har matats in i GenAI-verktyg? Möjligt brott mot patientdatalagen. | E-005 | Hög | Intervjua personal, granska loggar |
+| U-009 | Vad bad meddelandet exakt om? | E-006, A-004 | Normal | Begär kopia av meddelandet |
+| U-010 | Kan nätverket se och stoppa data som skickas till AI-tjänster (brandvägg, övervakning)? | E-005, U-003 | Normal | Fråga IT-ansvarig/IT-leverantören |
 
 **Status:** Samtliga informationsluckor är öppna.
 
