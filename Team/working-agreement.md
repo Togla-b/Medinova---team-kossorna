@@ -69,6 +69,6 @@ Genom att skriva mitt namn godkänner jag detta working agreement.
 | Gabriel | 2026-12-08 |
 | Algot | 2026-12-08 |
 | Martin | 2026-12-08 |
-| | |
+| Andre | 2026-12-09 |
 | | |
 | | |
