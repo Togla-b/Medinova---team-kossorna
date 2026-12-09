@@ -14,7 +14,7 @@
 | Martin | Martin-predovan | inte tilldelat än | GRC/process |
 | Rasmus | Rasmus | inte tilldelat än | InfoSec |
 | Kareem | Kareem12341 | inte tilldelat än | inte tilldelat än |
-| Andre | andre-chas | inte tilldelat än | inte tilldelat än |
+| Andre | andre-chas | inte tilldelat än | SOC Analyst |
 
 ## 2. Kommunikation
 
