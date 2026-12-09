@@ -32,15 +32,37 @@ Kända tjänster och beroenden i kursens klientbriefing är patientportal, elekt
 
 Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är **inte** en verifierad systemarkitektur.
 
-### 1.3 Tillgångar – första arbetslista
 
-| Tillgång (förslag) | Verksamhetsvärde | Möjliga CIA-konsekvenser | Status |
+### 1.3 Kritiska tillgångar – prioritering
+
+Vi har identifierat fem viktiga tillgångar hos MediNova och rangordnat dem utifrån deras betydelse för verksamheten och patientsäkerheten.
+
+| Prioritet | Kritisk tillgång | Motivering |
+|---|---|---|
+| 1 | Patientjournaler och medicinska data | Kritiska för patientsäkerheten. Felaktig, läckt eller otillgänglig information kan påverka vården direkt. |
+| 2 | Diagnostiksystem och provsvar | Felaktiga eller otillgängliga provsvar kan påverka medicinska beslut och försena vården. |
+| 3 | Patientportal och bokningssystem | Viktiga för patientkontakt, tidsbokningar och tillgång till vårdtjänster. |
+| 4 | IT-infrastruktur och nätverk | Nödvändiga för att systemen ska fungera och kunna kommunicera med varandra. |
+| 5 | Externa administrativa tjänster | Microsoft 365 och betaltjänster behövs för kommunikation, betalningar och administration. |
+
+### CIA-bedömning
+
+| Tillgång | Konfidentialitet | Riktighet | Tillgänglighet |
 |---|---|---|---|
-| Patientjournalinformation | Underlag för patientsäker vård | Röjande, felaktiga uppgifter och otillgänglighet kan påverka vården | Preliminär |
-| Patientportaltjänst | Stöd för patientkontakt och journalåtkomst | Obehörig åtkomst eller avbrott kan påverka patienter | Preliminär |
-| Diagnostikinformation och tjänst | Stöd för diagnostik | Felaktighet eller avbrott kan påverka vårdarbetet | Preliminär |
+| Patientjournaler och medicinska data | Hög | Hög | Hög |
+| Diagnostiksystem och provsvar | Hög | Hög | Hög |
+| Patientportal och bokningssystem | Hög | Hög | Hög |
+| IT-infrastruktur och nätverk | Medel | Hög | Hög |
+| Externa administrativa tjänster | Medel | Hög | Medel |
 
-**Nästa steg:** Gruppen väljer tre kritiska tillgångar, identifierar ägare och motiverar konfidentialitet, riktighet och tillgänglighet var för sig under workshopen.
+### Slutsats
+
+Vi prioriterar patientjournaler, diagnostiksystem och patientportal högst eftersom dessa har stor betydelse för patientsäkerheten och verksamhetens förmåga att bedriva vård.
+
+Prioriteringen och CIA-bedömningen är preliminära och baseras på den information vi hittills fått från MediNova.
+
+Systemberoenden, informationsinnehåll och befintliga säkerhetskontroller behöver undersökas innan bedömningen kan fastställas.
+
 
 ## 2. System Overview
 
