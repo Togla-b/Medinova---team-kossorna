@@ -32,15 +32,59 @@ Kända tjänster och beroenden i kursens klientbriefing är patientportal, elekt
 
 Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är **inte** en verifierad systemarkitektur.
 
-### 1.3 Tillgångar – första arbetslista
 
-| Tillgång (förslag) | Verksamhetsvärde | Möjliga CIA-konsekvenser | Status |
+
+### 1.3 Kritiska tillgångar – prioritering
+
+Vi har identifierat fem viktiga tillgångar hos MediNova och rangordnat dem utifrån deras betydelse för verksamheten och patientsäkerheten.
+
+| Prioritet | Kritisk tillgång | Motivering |
+|---|---|---|
+| 1-Hög | Patientjournaler och medicinska data | Kritiska för patientsäkerheten. Felaktig, läckt eller otillgänglig information kan påverka vården direkt. |
+| 2-Hög | Diagnostiksystem och provsvar | Felaktiga eller otillgängliga provsvar kan påverka medicinska beslut och försena vården. |
+| 3-Hög | Patientportal och bokningssystem | Viktiga för patientkontakt, tidsbokningar och tillgång till vårdtjänster. |
+| 4-Medel | IT-infrastruktur, nätverk och Microsoft 365 | Viktiga för kommunikation, drift och åtkomst till verksamhetens system. |
+| 5-Låg | Betaltjänster och Försäkringskassan | Viktiga för betalningar, intyg och administration, men bedöms ha lägre direkt påverkan på vården vid kortare avbrott. |
+
+### CIA-bedömning
+
+| Tillgång | Konfidentialitet | Riktighet | Tillgänglighet |
 |---|---|---|---|
-| Patientjournalinformation | Underlag för patientsäker vård | Röjande, felaktiga uppgifter och otillgänglighet kan påverka vården | Preliminär |
-| Patientportaltjänst | Stöd för patientkontakt och journalåtkomst | Obehörig åtkomst eller avbrott kan påverka patienter | Preliminär |
-| Diagnostikinformation och tjänst | Stöd för diagnostik | Felaktighet eller avbrott kan påverka vårdarbetet | Preliminär |
+| Patientjournaler och medicinska data | Hög | Hög | Hög |
+| Diagnostiksystem och provsvar | Hög | Hög | Hög |
+| Patientportal och bokningssystem | Hög | Hög | Hög |
+| IT-infrastruktur, nätverk och Microsoft 365 | Hög | Hög | Hög |
+| Betaltjänster och Försäkringskassan | Hög | Hög | Låg* |
 
-**Nästa steg:** Gruppen väljer tre kritiska tillgångar, identifierar ägare och motiverar konfidentialitet, riktighet och tillgänglighet var för sig under workshopen.
+*Låg tillgänglighetsprioritet avser ett kortare avbrott, inte låga säkerhetskrav. Tjänsterna kan hantera känsliga personuppgifter och betalningsinformation.
+
+### Slutsats
+
+Vi prioriterar patientjournaler, diagnostiksystem och patientportal högst eftersom dessa har störst direkt betydelse för patientsäkerheten.
+
+Betaltjänster och kontakten med Försäkringskassan bedöms ha lägre omedelbar påverkan vid kortare avbrott, men är fortfarande viktiga för verksamheten.
+
+Prioriteringen är preliminär och behöver verifieras med MediNova.
+
+
+### 1.4 Konsekvenser och skydd för kritiska tillgångar
+
+| Kritisk tillgång | Exempel om något händer | Vad behöver vi kontrollera? |
+|---|---|---|
+| Patientjournaler och medicinska data | Obehöriga får tillgång till patientinformation eller journalerna blir otillgängliga. | Behörighetskontroller, åtkomstloggar, säkerhetskopiering och återställning. |
+| Diagnostiksystem och provsvar | Provsvar ändras felaktigt eller går inte att komma åt. | Spårbarhet, kontroll av riktighet och reservrutiner. |
+| Patientportal och bokningssystem | Portalen slutar fungera och patienter kan inte boka tider eller kontakta vården. | Säker inloggning, alternativa bokningsrutiner och återställning. |
+| IT-infrastruktur, nätverk och Microsoft 365 | Ett användarkonto kapas eller viktiga system blir otillgängliga. | Åtkomstkontroller, övervakning och incidenthantering. |
+| Betaltjänster och Försäkringskassan | Betalningar eller intyg kan inte hanteras. | Skydd av personuppgifter, reservrutiner och uppföljning. |
+
+**Bedömning:**
+
+Exemplen beskriver möjliga konsekvenser, inte bekräftade incidenter hos MediNova.
+
+Team Kossorna behöver undersöka vilka säkerhetskontroller och reservrutiner som redan finns och om de har testats.
+
+Den externa IT-leverantörens påstående om att systemen är säkra behöver verifieras innan vi kan dra slutsatser.
+
 
 ## 2. System Overview
 
