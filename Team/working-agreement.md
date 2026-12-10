@@ -9,12 +9,12 @@
 
 | Namn | GitHub-namn | Ansvarsområde | Vald professionell roll |
 |---|---|---|---|
-| Algot | Togla-b | inte tilldelat än | Advisor |
-| Gabriel | Gabbe17 | inte tilldelat än | SOC Analyst |
-| Martin | Martin-predovan | inte tilldelat än | GRC/process |
-| Rasmus | Rasmus | inte tilldelat än | InfoSec |
-| Kareem | Kareem12341 | inte tilldelat än |InfoSec|
-| Andre | andre-chas | inte tilldelat än | SOC Analyst |
+| Algot | Togla-b | Scrum Master | Advisor |
+| Gabriel | Gabbe17 | Product Owner | SOC Analyst |
+| Martin | Martin-predovan | Scrum team | GRC/process |
+| Rasmus | Rasmus | Scrum team | InfoSec |
+| Kareem | Kareem12341 | Scrum team |InfoSec|
+| Andre | andre-chas | Scrum team | SOC Analyst |
 
 ## 2. Kommunikation
 
