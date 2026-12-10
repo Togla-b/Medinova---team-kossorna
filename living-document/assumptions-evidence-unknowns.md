@@ -70,6 +70,8 @@ Klientens muntliga uppgifter är evidens för vad som har sagts, men inte automa
 | U-008 | Vilken data, även patientdata, har matats in i GenAI-verktyg? Möjligt brott mot patientdatalagen. | E-005 | Hög | Intervjua personal, granska loggar |
 | U-009 | Vad bad meddelandet exakt om? | E-006, A-004 | Normal | Begär kopia av meddelandet |
 | U-010 | Kan nätverket se och stoppa data som skickas till AI-tjänster (brandvägg, övervakning)? | E-005, U-003 | Normal | Fråga IT-ansvarig/IT-leverantören |
+| U-011 | Vilka roller har behörighet att skapa, ändra och avboka patienttider i MediNovas bokningssystem? | Systemdiagram – antagen ombokning av läkare och administrativ personal | Normal | Begär behörighetsbeskrivning och fråga verksamhetsansvarig |
+
 
 **Status:** Samtliga informationsluckor är öppna.
 
