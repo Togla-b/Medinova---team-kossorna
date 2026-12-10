@@ -32,10 +32,6 @@ Kända tjänster och beroenden i kursens klientbriefing är patientportal, elekt
 
 Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är **inte** en verifierad systemarkitektur.
 
-
-
-1.3, ersätt hela avsnittet från “### 1.3” fram till “### 1.4” med detta:
-
 ### 1.3 Kritiska tillgångar
 
 #### Tillgångar enligt MediNovas tillgångsdiagram (2026-12-10)
