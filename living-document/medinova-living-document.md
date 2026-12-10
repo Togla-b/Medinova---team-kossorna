@@ -32,9 +32,39 @@ Kända tjänster och beroenden i kursens klientbriefing är patientportal, elekt
 
 Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är **inte** en verifierad systemarkitektur.
 
+### 1.3 Kritiska tillgångar
 
+#### Tillgångar enligt MediNovas tillgångsdiagram (2026-12-10)
 
-### 1.3 Kritiska tillgångar – prioritering
+Listan bygger på MediNovas officiella tillgångs- och systemdiagram (se avsnitt 2.3). ID:n följer diagrammet och ska inte förväxlas med antaganden i A/E/U-loggen.
+
+| Tillgång-ID | Tillgång | Förklaring |
+|---|---|---|
+| A01 | Patienter | Personer som använder MediNovas tjänster |
+| A02 | Leverantörspersonal | Extern IT-leverantör |
+| A03 | Internet | Opålitligt nätverk |
+| A04 | Patientportal | Webbapplikation |
+| A05 | Omvänd proxy / WAF | Skyddar webbtrafiken in till portalen |
+| A06 | Identitetstjänst | Autentisering och behörighet |
+| A07 | E-post och samarbetsverktyg | Kommunikation internt och externt |
+| A08 | Elektroniska patientjournaler | EHR |
+| A09 | Patientdatalager | Patientinformation |
+| A10 | Bokning och vårdtjänster | Tidsbokning och vårdflöden |
+| A11 | Administrationssystem | T.ex. fjärrhantering och övervakning (RMM) |
+| A12 | Databaser | Lagring av verksamhetsdata |
+| A13 | Säkerhetskopiering och återställning | Kontinuitet i verksamheten |
+| A14 | Nyckelhantering | Krypteringsnycklar |
+| A15 | Loggning och övervakning | SIEM |
+| A16 | MediNova-organisationen | Personer, processer och policyer |
+
+**Koppling till tidigare tillgångar (nedan):**
+- Microsoft 365 ingår i A07.
+- Diagnostiksystem och provsvar ingår i A08 och A09.
+- Försäkringskassan (regelverk och efterlevnad) ingår i A16.
+- IT-infrastruktur och nätverk motsvaras av zonen *Internal network* i diagrammet, med bl.a. A11 och A12.
+- Betaltjänster finns inte i diagrammet och tas upp i A/E/U-loggen.
+
+#### Tidigare prioritering (före tillgångsdiagrammet)
 
 Vi har identifierat fem viktiga tillgångar hos MediNova och rangordnat dem utifrån deras betydelse för verksamheten och patientsäkerheten.
 
@@ -46,7 +76,7 @@ Vi har identifierat fem viktiga tillgångar hos MediNova och rangordnat dem utif
 | 4-Medel | IT-infrastruktur, nätverk och Microsoft 365 | Viktiga för kommunikation, drift och åtkomst till verksamhetens system. |
 | 5-Låg | Betaltjänster och Försäkringskassan | Viktiga för betalningar, intyg och administration, men bedöms ha lägre direkt påverkan på vården vid kortare avbrott. |
 
-### CIA-bedömning
+#### CIA-bedömning
 
 | Tillgång | Konfidentialitet | Riktighet | Tillgänglighet |
 |---|---|---|---|
@@ -58,14 +88,13 @@ Vi har identifierat fem viktiga tillgångar hos MediNova och rangordnat dem utif
 
 *Låg tillgänglighetsprioritet avser ett kortare avbrott, inte låga säkerhetskrav. Tjänsterna kan hantera känsliga personuppgifter och betalningsinformation.
 
-### Slutsats
+#### Slutsats
 
 Vi prioriterar patientjournaler, diagnostiksystem och patientportal högst eftersom dessa har störst direkt betydelse för patientsäkerheten.
 
 Betaltjänster och kontakten med Försäkringskassan bedöms ha lägre omedelbar påverkan vid kortare avbrott, men är fortfarande viktiga för verksamheten.
 
 Prioriteringen är preliminär och behöver verifieras med MediNova.
-
 
 ### 1.4 Konsekvenser och skydd för kritiska tillgångar
 
@@ -108,7 +137,9 @@ Vi saknar verifierad information om systemens placering och integrationer, var p
 
 ### 2.3 Diagram och dataflöden
 
-**Inte färdigt.** Under workshop 3 ska gruppen ta fram en redigerbar systemmodell med minst två namngivna dataflöden, externa beroenden och trust boundaries. Diagrammet ska länkas här när det finns.
+MediNovas officiella tillgångs- och systemdiagram (2026-12-10) visar systemets tillgångar (A01–A16) och nätverkszoner, bl.a. *Internet* och *Internal network*. Tillgångarna beskrivs i avsnitt 1.3. Vårt tidigare utkast finns kvar som historik i samma fil.
+
+Se diagrammet här: [Diagram.md](../Diagram-Medinova/Diagram.md)
 
 ## 3. Klientmöte 2026-12-07
 
