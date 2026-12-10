@@ -1,13 +1,12 @@
-
 # MediNova – Living Document
 
 **Kurs:** ITSX26 · Kurs 3 – Grundläggande IT-säkerhet och Threat Modelling  
 **Grupp:** Team Kossorna  
-**Datum:** 2026-12-07  
-**Status:** Utkast – Preparation I, vecka 1  
+**Datum:** 2026-12-10  
+**Status:** Utkast – Preparation I, uppdaterat efter workshop  
 **Ägare/granskare:** Bestäms av gruppen
 
-> Detta är gruppens levande säkerhetsbedömning. Dokumentet uppdateras efterhand. Klientuttalanden, antaganden och informationsluckor ska hållas isär; tekniska detaljer får inte gissas fram.
+Detta är gruppens levande säkerhetsbedömning. Dokumentet uppdateras efterhand. Klientuttalanden, antaganden och informationsluckor ska hållas isär; tekniska detaljer får inte gissas fram.
 
 ## 1. Organisation Overview
 
@@ -17,9 +16,11 @@ MediNova är en fiktiv svensk specialistvårdgivare med cirka 60 medarbetare. Ve
 
 Kända tjänster och beroenden i kursens klientbriefing är patientportal, elektroniska patientjournaler, uppkopplad diagnostikutrustning, Microsoft 365, betaltjänster och delvis outsourcad IT. Den interna säkerhetskapaciteten är begränsad.
 
-**Vårt uppdrag:** Att hjälpa MediNovas ledning förstå säkerhetsläget *innan* vi rekommenderar säkerhetsåtgärder.
+IT-driften sköts delvis av en extern leverantör. Det är ännu inte klarlagt exakt vilka system, tjänster och administrativa uppgifter som leverantören ansvarar för.
 
-**Källa:** *Welcome to MediNova*, bild 2–3, 2026-12-07.
+Vårt uppdrag: Att hjälpa MediNovas ledning förstå säkerhetsläget innan vi rekommenderar säkerhetsåtgärder.
+
+**Källa:** Welcome to MediNova, bild 2–3, 2026-12-07.
 
 ### 1.2 Verksamhetstjänster och intressenter – preliminärt
 
@@ -30,9 +31,7 @@ Kända tjänster och beroenden i kursens klientbriefing är patientportal, elekt
 | Diagnostik | Uppkopplad diagnostikutrustning | Patienter och vårdpersonal |
 | Administration | Microsoft 365 och betaltjänster | Administrativ personal, ledning och leverantörer |
 
-Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är **inte** en verifierad systemarkitektur.
-
-
+Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är inte en verifierad systemarkitektur.
 
 ### 1.3 Kritiska tillgångar – prioritering
 
@@ -43,10 +42,10 @@ Vi har identifierat fem viktiga tillgångar hos MediNova och rangordnat dem utif
 | 1-Hög | Patientjournaler och medicinska data | Kritiska för patientsäkerheten. Felaktig, läckt eller otillgänglig information kan påverka vården direkt. |
 | 2-Hög | Diagnostiksystem och provsvar | Felaktiga eller otillgängliga provsvar kan påverka medicinska beslut och försena vården. |
 | 3-Hög | Patientportal och bokningssystem | Viktiga för patientkontakt, tidsbokningar och tillgång till vårdtjänster. |
-| 4-Medel | IT-infrastruktur, nätverk och Microsoft 365 | Viktiga för kommunikation, drift och åtkomst till verksamhetens system. |
+| 4-Medel | IT-infrastruktur, nätverk och Microsoft 365 | Viktiga för kommunikation, drift och åtkomst till verksamhetens system. Ett komprometterat konto kan även innebära risk för information som hanteras via e-post och andra tjänster. |
 | 5-Låg | Betaltjänster och Försäkringskassan | Viktiga för betalningar, intyg och administration, men bedöms ha lägre direkt påverkan på vården vid kortare avbrott. |
 
-### CIA-bedömning
+#### CIA-bedömning
 
 | Tillgång | Konfidentialitet | Riktighet | Tillgänglighet |
 |---|---|---|---|
@@ -56,16 +55,15 @@ Vi har identifierat fem viktiga tillgångar hos MediNova och rangordnat dem utif
 | IT-infrastruktur, nätverk och Microsoft 365 | Hög | Hög | Hög |
 | Betaltjänster och Försäkringskassan | Hög | Hög | Låg* |
 
-*Låg tillgänglighetsprioritet avser ett kortare avbrott, inte låga säkerhetskrav. Tjänsterna kan hantera känsliga personuppgifter och betalningsinformation.
+*Låg tillgänglighetsprioritet avser ett kortare avbrott, inte låga säkerhetskrav. Tjänsterna kan hantera känsliga personuppgifter och betalningsinformation.*
 
-### Slutsats
+#### Slutsats
 
 Vi prioriterar patientjournaler, diagnostiksystem och patientportal högst eftersom dessa har störst direkt betydelse för patientsäkerheten.
 
 Betaltjänster och kontakten med Försäkringskassan bedöms ha lägre omedelbar påverkan vid kortare avbrott, men är fortfarande viktiga för verksamheten.
 
 Prioriteringen är preliminär och behöver verifieras med MediNova.
-
 
 ### 1.4 Konsekvenser och skydd för kritiska tillgångar
 
@@ -74,7 +72,7 @@ Prioriteringen är preliminär och behöver verifieras med MediNova.
 | Patientjournaler och medicinska data | Obehöriga får tillgång till patientinformation eller journalerna blir otillgängliga. | Behörighetskontroller, åtkomstloggar, säkerhetskopiering och återställning. |
 | Diagnostiksystem och provsvar | Provsvar ändras felaktigt eller går inte att komma åt. | Spårbarhet, kontroll av riktighet och reservrutiner. |
 | Patientportal och bokningssystem | Portalen slutar fungera och patienter kan inte boka tider eller kontakta vården. | Säker inloggning, alternativa bokningsrutiner och återställning. |
-| IT-infrastruktur, nätverk och Microsoft 365 | Ett användarkonto kapas eller viktiga system blir otillgängliga. | Åtkomstkontroller, övervakning och incidenthantering. |
+| IT-infrastruktur, nätverk och Microsoft 365 | Ett användarkonto kapas eller viktiga system blir otillgängliga. Ett komprometterat konto kan även innebära risk för åtkomst till information i brevlådan eller andra tjänster. | Åtkomstkontroller, övervakning, loggning och incidenthantering. |
 | Betaltjänster och Försäkringskassan | Betalningar eller intyg kan inte hanteras. | Skydd av personuppgifter, reservrutiner och uppföljning. |
 
 **Bedömning:**
@@ -100,15 +98,81 @@ Matrisen är preliminär och bygger på rollerna i workshopens jobbannonser (wor
 
 ### 2.1 Vad vi vet
 
-Klientbriefingen nämner patientportal, elektroniska patientjournaler, diagnostikutrustning, Microsoft 365, betaltjänster och delvis outsourcad IT.
+Klientbriefingen nämner följande system och beroenden:
+
+| System eller beroende | Känd information |
+|---|---|
+| Patientportal | Används för patientkontakt. |
+| Elektroniska patientjournaler | Används för journalhantering. |
+| Diagnostikutrustning | Uppkopplad diagnostikutrustning används i verksamheten. |
+| Microsoft 365 | Används av organisationen. |
+| Betaltjänster | Ingår i verksamhetens digitala beroenden. |
+| Extern IT-leverantör | Sköter delar av IT-driften. |
+
+Detta beskriver kända delar av verksamhetens IT-miljö, men inte hur systemen är tekniskt uppbyggda eller sammankopplade.
 
 ### 2.2 Vad vi inte vet
 
-Vi saknar verifierad information om systemens placering och integrationer, var patientdata lagras, autentisering och auktorisering, leverantörernas behörigheter samt tekniska och organisatoriska trust boundaries.
+Vi saknar verifierad information om:
+
+- Systemens placering och integrationer.
+- Var patientdata lagras.
+- Hur autentisering och auktorisering fungerar.
+- Vilka behörigheter leverantörerna har.
+- Tekniska och organisatoriska trust boundaries.
+- Hur patientportalen kommunicerar med journalsystemet.
+- Vilka loggar som finns för Microsoft 365 och hur länge de sparas.
+- Hur diagnostikutrustningen är ansluten till övriga system.
+- Vilka externa tjänster som är kritiska för verksamheten.
+
+Dessa informationsluckor dokumenteras även i vår A/E/U-logg.
 
 ### 2.3 Diagram och dataflöden
 
-**Inte färdigt.** Under workshop 3 ska gruppen ta fram en redigerbar systemmodell med minst två namngivna dataflöden, externa beroenden och trust boundaries. Diagrammet ska länkas här när det finns.
+Gruppen ska ta fram en redigerbar systemkontextmodell som visar hur MediNovas system och dataflöden stödjer verksamhetens tjänster.
+
+Modellen ska innehålla:
+
+- Externa aktörer och externa tjänster.
+- Centrala system och processer.
+- Datalager och känslig information.
+- Riktade och namngivna dataflöden.
+- Trust boundaries.
+- Kritiska externa beroenden.
+- En legend som förklarar diagrammets symboler.
+
+Minst två viktiga dataflöden ska namnges och kunna följas i modellen.
+
+För varje viktigt dataflöde ska vi försöka identifiera:
+
+- Vem eller vad som initierar flödet.
+- Vilken information som överförs.
+- Var informationen behandlas eller lagras.
+- Vilken identitet och behörighet som används.
+- Vilka trust boundaries som passeras.
+- Vilka externa beroenden som påverkar flödet.
+
+Patientens åtkomst till information via patientportalen och användarens inloggning i Microsoft 365 är möjliga flöden att undersöka. De faktiska tekniska detaljerna behöver dock bekräftas.
+
+Okända komponenter ska markeras som okända i diagrammet i stället för att fyllas i med antaganden.
+
+Diagrammet ska sparas i redigerbart format och länkas här när det finns.
+
+### 2.4 Trust boundaries och externa beroenden
+
+En trust boundary är en analytisk gräns där förtroende eller kontrollförutsättningar förändras. Den behöver inte sammanfalla med en fysisk nätverksgräns.
+
+I vår modell utgår vi från tre typer av trust boundaries som tas upp i workshopen:
+
+| Typ | Exempel på koppling till MediNova | Vad behöver undersökas? |
+|---|---|---|
+| External | Internet, patienters enheter och betaltjänster. | Vilken information passerar gränsen och hur skyddas den? |
+| Supplier | Outsourcad IT-drift och eventuell privilegierad leverantörsåtkomst. | Vem kontrollerar identitet, konfiguration och loggar? |
+| Internal | Interna vårdflöden, journaler och samarbete. | Vilka interna system, zoner och roller behöver skiljas åt? |
+
+Detta är analytiska gränser i vår modell, inte bekräftade nätverksgränser eller en verifierad beskrivning av MediNovas arkitektur.
+
+De externa beroenden vi känner till är betaltjänster och den externa IT-leverantören. Vilka andra externa beroenden som är kritiska behöver undersökas.
 
 ## 3. Klientmöte 2026-12-07
 
@@ -118,9 +182,9 @@ Följande sex frågor är de frågor som gruppen uppgav att de faktiskt tog med 
 
 | ID | Klientfråga | Varför behöver vi svaret? | Prioritet |
 |---|---|---|---|
-| Q01 | Var lagras patientinformationen och vilka har tillgång till den? | För att förstå hur känsliga uppgifter lagras och skyddas. | **Hög – prioriterad** |
-| Q02 | Vilka digitala tjänster behövs för att ni ska kunna bedriva vård? | För att förstå vad som är väsentligt för verksamheten och vad som behöver prioriteras. | **Hög – prioriterad** |
-| Q03 | Hur är nätverket uppbyggt? | För att kunna identifiera möjliga sårbarheter och förstå hur system hänger ihop. | **Hög – prioriterad** |
+| Q01 | Var lagras patientinformationen och vilka har tillgång till den? | För att förstå hur känsliga uppgifter lagras och skyddas. | Hög – prioriterad |
+| Q02 | Vilka digitala tjänster behövs för att ni ska kunna bedriva vård? | För att förstå vad som är väsentligt för verksamheten och vad som behöver prioriteras. | Hög – prioriterad |
+| Q03 | Hur är nätverket uppbyggt? | För att kunna identifiera möjliga sårbarheter och förstå hur system hänger ihop. | Hög – prioriterad |
 | Q04 | Vilka delar av verksamhetens IT sköter den externa IT-leverantören? | För att förstå vilka delar av IT-miljön leverantören ansvarar för och hanterar. | Normal |
 | Q05 | Hur transporteras informationen till patientjournalen, exempelvis i klartext eller med TLS? | För att förstå vilket skydd informationen har under överföringen. | Normal |
 | Q06 | Hur upptäcker och hanterar ni säkerhetsincidenter idag? | För att förstå den nuvarande säkerhets- och incidenthanteringskapaciteten. | Normal |
@@ -141,7 +205,7 @@ Klientrepresentanten arbetade inom sälj. Nedanstående är de uppgifter som not
 
 **Källkritisk bedömning:**
 
-Svaren ger vissa upplysningar men flera tekniska frågor kvarstår. Ett klientuttalande är evidens för *vad som sades*, inte ett bevis för att tekniska skydd är implementerade eller fungerar.
+Svaren ger vissa upplysningar men flera tekniska frågor kvarstår. Ett klientuttalande är evidens för vad som sades, inte ett bevis för att tekniska skydd är implementerade eller fungerar.
 
 **Nästa steg:**
 
@@ -153,7 +217,7 @@ Vi dokumenterar fakta, antaganden och informationsluckor i vår separata A/E/U-l
 
 Loggen innehåller källor, verifieringsbehov, prioriteringar och nästa steg.
 
-Se vår [A/E/U-logg](assumptions-evidence-unknowns.md).
+Se vår A/E/U-logg.
 
 Loggen uppdateras när vi får ny information från MediNova.
 
@@ -170,6 +234,20 @@ Ej påbörjat – Preparation II.
 ## 7. Incident Investigation
 
 Ej påbörjad – senare kursfas.
+
+### 7.1 Tillgänglig incidentinformation
+
+Incidentbeskrivningen innehåller följande uppgifter:
+
+- En misstänkt inloggning upptäcktes i Microsoft 365.
+- Ett medarbetarkonto har blivit komprometterat.
+- Misstänkt aktivitet förekom i kontots brevlåda.
+- Kontot kan ha haft åtkomst till patientdokument.
+- Omfattningen av eventuell åtkomst eller exponering är ännu okänd.
+
+Det är ännu inte fastställt om patientdokument faktiskt öppnades eller hämtades, vilken information som i så fall berördes eller hur kontot komprometterades.
+
+Uppgifterna ska användas som utgångspunkt för den kommande incidentutredningen. De ska inte tolkas som bevis för att patientdata har läckt ut.
 
 ## 8. Incident Response and Containment
 
@@ -199,22 +277,23 @@ Ej påbörjad – senare kursfas.
 
 Skrivs i slutfasen utifrån granskade resultat.
 
----
-
 ## Nästa steg vecka 1
 
-- [x] Låt gruppen granska och godkänna utkastet; utse dokumentägare och granskare.
-- [x] Skapa AI-use log och dokumentera vilka AI-förslag som kontrollerats, accepterats eller avvisats.
-- [x] Sammanställ sex faktiska klientfrågor och prioritera tre med motiveringar (gruppens granskning återstår).
-- [x] Skapa roll-/ansvarsmatris och prioritera tre tillgångar med CIA-konsekvenser.
-- [ ] Skapa redigerbart systemdiagram, två namngivna dataflöden och trust boundaries.
-- [ ] Skapa working agreement, sprintmål, task board och Definition of Done.
-
+- [ ] Låt gruppen granska och godkänna utkastet; utse dokumentägare och granskare.
+- [ ] Skapa AI-use log och dokumentera vilka AI-förslag som kontrollerats, accepterats eller avvisats.
+- [ ] Sammanställ sex faktiska klientfrågor och prioritera tre med motiveringar (gruppens granskning återstår).
+- [ ] Skapa roll-/ansvarsmatris och prioritera tre tillgångar med CIA-konsekvenser.
+- [ ] Färdigställ och spara ett redigerbart systemkontextdiagram med minst två namngivna dataflöden, trust boundaries och externa beroenden.
+- [ ] Lägg till en legend och markera okända komponenter i diagrammet.
+- [ ] Uppdatera A/E/U-loggen med nya antaganden och informationsluckor från systemmodellen.
+- [ ] Skapa eller färdigställ Working Agreement, sprintmål, task board och Definition of Done.
+- [ ] Utse ägare och granskare för gruppens uppgifter.
+- [ ] Säkerställ att AI-use log är uppdaterad.
 
 ## AI-användning
 
-AI-användningen dokumenteras i mappen [Ai](../Ai/). Varje gruppmedlem har en egen mapp där hen fyller i sin egen AI-use log.
+AI-användningen dokumenteras i mappen Ai. Varje gruppmedlem har en egen mapp där hen fyller i sin egen AI-use log.
 
 ## Team
 
-Se vårt [Working Agreement](../Team/working-agreement.md).
+Se vårt [Working Agreement](https://github.com/Togla-b/Medinova-team-kossorna/blob/main/Team/working-agreement.md).
