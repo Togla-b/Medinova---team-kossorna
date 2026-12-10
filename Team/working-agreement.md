@@ -13,7 +13,7 @@
 | Gabriel | Gabbe17 | inte tilldelat än | SOC Analyst |
 | Martin | Martin-predovan | inte tilldelat än | GRC/process |
 | Rasmus | Rasmus | inte tilldelat än | InfoSec |
-| Kareem | Kareem12341 | inte tilldelat än |SOC Analyst|
+| Kareem | Kareem12341 | inte tilldelat än |InfoSec|
 | Andre | andre-chas | inte tilldelat än | SOC Analyst |
 
 ## 2. Kommunikation
