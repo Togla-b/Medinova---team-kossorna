@@ -203,7 +203,7 @@ Skrivs i slutfasen utifrån granskade resultat.
 
 ## Nästa steg vecka 1
 
-- [ ] Låt gruppen granska och godkänna utkastet; utse dokumentägare och granskare.
+- [x] Låt gruppen granska och godkänna utkastet; utse dokumentägare och granskare.
 - [x] Skapa AI-use log och dokumentera vilka AI-förslag som kontrollerats, accepterats eller avvisats.
 - [x] Sammanställ sex faktiska klientfrågor och prioritera tre med motiveringar (gruppens granskning återstår).
 - [x] Skapa roll-/ansvarsmatris och prioritera tre tillgångar med CIA-konsekvenser.

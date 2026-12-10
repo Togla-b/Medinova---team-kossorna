@@ -28,5 +28,5 @@ Task board: *(länk till GitHub Projects)*
 - [x] Repo, Living Document, A/E/U-logg och AI-use log startade
 - [x] Sex klientfrågor formulerade, tre prioriterade
 - [x] Working Agreement påbörjat
-- [ ] Varje medlem har valt en professionell roll
+- [x] Varje medlem har valt en professionell roll
 - [x] Verifieringsplan för minst ett antagande
