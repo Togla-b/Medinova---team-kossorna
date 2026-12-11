@@ -1,0 +1,19 @@
+External Trust Boundary
+Området utanför MediNova med minimal kontroll. Inkluderar internet, patientens enhet och betaltjänsten.
+Kan lita på: Patienten initierar flödet korrekt.
+Kan inte lita på: Enhetens säkerhet, MITM-attacker, extra loggning.
+Kontrolleras av: Patienten själv.
+Flöden som passerar: Patient → Portal (inloggning, records request).
+
+Supplier Trust Boundary (IT-leverantör + Microsoft 365)
+Outsourcad drift, molntjänster och identitetshantering.
+Kan lita på: Microsoft 365 levererar identitetstjänster enligt SLA.
+Kan inte lita på: Privileged access, loggning av patientdata, konfiguration.
+Kontrolleras av: IT-leverantören och Microsoft 365.
+Flöden som passerar: Portal ↔ Microsoft 365 (autentiseringstoken, e-post), System ↔ IT-leverantör (drift, backup).
+
+External Entities som ska läggas till
+
+IT-leverantör
+Microsoft 365
+Betaltjänst
