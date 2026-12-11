@@ -31,7 +31,6 @@ Vårt uppdrag: Att hjälpa MediNovas ledning förstå säkerhetsläget innan vi 
 | Diagnostik | Uppkopplad diagnostikutrustning | Patienter och vårdpersonal |
 | Administration | Microsoft 365 och betaltjänster | Administrativ personal, ledning och leverantörer |
 
-Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är inte en verifierad systemarkitektur.
 Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är **inte** en verifierad systemarkitektur.
 
 ### 1.3 Kritiska tillgångar
