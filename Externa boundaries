@@ -1,19 +1,41 @@
-External Trust Boundary
-Området utanför MediNova med minimal kontroll. Inkluderar internet, patientens enhet och betaltjänsten.
-Kan lita på: Patienten initierar flödet korrekt.
-Kan inte lita på: Enhetens säkerhet, MITM-attacker, extra loggning.
-Kontrolleras av: Patienten själv.
-Flöden som passerar: Patient → Portal (inloggning, records request).
+## Trust Boundaries – MediNova
 
-Supplier Trust Boundary (IT-leverantör + Microsoft 365)
-Outsourcad drift, molntjänster och identitetshantering.
-Kan lita på: Microsoft 365 levererar identitetstjänster enligt SLA.
-Kan inte lita på: Privileged access, loggning av patientdata, konfiguration.
-Kontrolleras av: IT-leverantören och Microsoft 365.
-Flöden som passerar: Portal ↔ Microsoft 365 (autentiseringstoken, e-post), System ↔ IT-leverantör (drift, backup).
+### External Trust Boundary
+Området utanför MediNova med minimal kontroll. Inkluderar internet, patientens enhet och betaltjänsten.  
+**Kan lita på**: — (systemet kan inte lita på att patienten initierar flödet korrekt; vem som helst på internet kan låtsas vara patient). Förtroende uppstår först efter autentisering via identitetstjänsten (**A06**).  
+**Kan inte lita på**: Patientens enhet/identitet, MITM-attacker.  
+**Kontrolleras av**: Patienten själv (innan inloggning).  
+**Flöden som passerar**: **F01** Patient → Portal (inloggning, records request).
 
-External Entities som ska läggas till
+### Supplier Trust Boundary (IT-leverantör + Microsoft 365)
+Outsourcad drift, molntjänster och identitetshantering.  
+**Kan lita på**: Microsoft 365 levererar identitetstjänster (**antagande** – behöver verifieras).  
+**Kan inte lita på**: Privileged access, loggning av patientdata, konfiguration.  
+**Kontrolleras av**: Delat ansvar – IT-leverantören och Microsoft 365 hanterar drift och infrastruktur; MediNova styr själv MFA, behörigheter, loggning och avtalskrav.  
+**Flöden som passerar**:  
+- **F02** Portal ↔ Microsoft 365 (autentiseringstoken, e-post) – antagande  
+- **F03** System ↔ IT-leverantör (drift, backup) – antagande
 
-IT-leverantör
-Microsoft 365
-Betaltjänst
+### Internal Trust Boundary
+Kliniska arbetsflöden, journaler och internt samarbete inom MediNova.  
+**Kan lita på**: Interna roller och behörigheter är korrekt tilldelade.  
+**Kan inte lita på**: Insiderhot, felaktig åtkomst mellan roller.  
+**Kontrolleras av**: MediNova (interna roller).  
+**Zoner som behöver hållas isär**: DMZ, Internal och Management.
+
+---
+
+## External Entities som ska läggas till
+- IT-leverantör  
+- Microsoft 365  
+- Betaltjänst (antagande – förs in i A/E/U-logg om den inte finns i MediNovas diagram)
+
+---
+
+## A/E/U-poster att lägga till
+- Assumption: Microsoft 365 levererar identitetstjänster enligt SLA (behöver verifieras).  
+- Assumption: Portal kommunicerar med Microsoft 365 för autentisering och e-post (**F02**).  
+- Assumption: IT-leverantören har åtkomst till backup av systemet (**F03**).  
+- Assumption: Betaltjänsten ingår i MediNovas system (om ej i diagrammet).  
+- Unknown: Exakt vilken data IT-leverantören kan se eller ändra vid privileged access.  
+- Unknown: Vilken nivå av loggning Microsoft 365 har på patientrelaterad trafik.
