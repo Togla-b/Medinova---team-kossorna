@@ -124,7 +124,7 @@ flowchart LR
     A04 -.->|"?"| PAY
 ```
 
-De streckade pilarna är flöden där vi inte vet vem som har kontrollen. Betaltjänsten har frågetecken eftersom den inte finns med i lärarens diagram.
+De streckade pilarna är flöden där vi inte vet vem som har kontrollen. Betaltjänsten har frågetecken eftersom den inte finns med i medinovas diagram.
 
 ## External Entities
 - IT-leverantör (A02)  
