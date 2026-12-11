@@ -22,7 +22,7 @@ Vi agerar säkerhetsteam åt MediNova, en fiktiv svensk specialistvårdgivare me
 | [Ai/](Ai/) | AI-use logs, en per person |
 | [Team/](Team/) | Working Agreement |
 
-Task board: *(länk till GitHub Projects)*
+Task board: [Task Board/](https://github.com/users/Togla-b/projects/1)
 
 ## Status just nu (vecka 1)
 - [x] Repo, Living Document, A/E/U-logg och AI-use log startade
