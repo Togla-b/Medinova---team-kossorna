@@ -260,7 +260,14 @@ Viktiga förändringar och slutsatser förs sedan in i Living Document.
 
 ## 5. Threat Analysis
 
-Ej påbörjad – Preparation II.
+Vi har genomfört en preliminär hotidentifiering med STRIDE utifrån Sophias referensdiagram.
+
+Analysen omfattar åtta möjliga hot mot MediNovas tillgångar, dataflöden och trust boundaries.
+
+Se vår [STRIDE – Hotidentifiering](../Threat-Analysis/medinova-stride-hotidentifiering.md).
+
+**Status:** Preliminär analys. Hoten behöver granskas och utvecklas vidare under Preparation II (vecka 2).
+
 
 ## 6. Risk Register
 
