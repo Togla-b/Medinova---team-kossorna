@@ -252,7 +252,7 @@ Vi dokumenterar fakta, antaganden och informationsluckor i vår separata A/E/U-l
 
 Loggen innehåller källor, verifieringsbehov, prioriteringar och nästa steg.
 
-Se vår A/E/U-logg.
+Se vår [A/E/U-logg](assumptions-evidence-unknowns.md).
 
 Loggen uppdateras när vi får ny information från MediNova.
 
