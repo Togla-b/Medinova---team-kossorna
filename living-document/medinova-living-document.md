@@ -31,6 +31,7 @@ Vårt uppdrag: Att hjälpa MediNovas ledning förstå säkerhetsläget innan vi 
 | Diagnostik | Uppkopplad diagnostikutrustning | Patienter och vårdpersonal |
 | Administration | Microsoft 365 och betaltjänster | Administrativ personal, ledning och leverantörer |
 
+Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är inte en verifierad systemarkitektur.
 Intressenterna och ansvarsfördelningen behöver bekräftas. Tabellen är **inte** en verifierad systemarkitektur.
 
 ### 1.3 Kritiska tillgångar
@@ -62,7 +63,7 @@ Listan bygger på MediNovas officiella tillgångs- och systemdiagram (se avsnitt
 - Microsoft 365 ingår i A07.
 - Diagnostiksystem och provsvar ingår i A08 och A09.
 - Försäkringskassan (regelverk och efterlevnad) ingår i A16.
-- IT-infrastruktur och nätverk motsvaras av zonen *Internal network* i diagrammet, med bl.a. A11 och A12.
+- IT-infrastruktur och nätverk motsvaras av zonerna *Internal network* (bl.a. A12) och *Management network* (A11) i diagrammet.
 - Betaltjänster finns inte i diagrammet och tas upp i A/E/U-loggen.
 
 #### Tidigare prioritering (före tillgångsdiagrammet)
@@ -151,7 +152,6 @@ Vi saknar verifierad information om:
 - Var patientdata lagras.
 - Hur autentisering och auktorisering fungerar.
 - Vilka behörigheter leverantörerna har.
-- Tekniska och organisatoriska trust boundaries.
 - Hur patientportalen kommunicerar med journalsystemet.
 - Vilka loggar som finns för Microsoft 365 och hur länge de sparas.
 - Hur diagnostikutrustningen är ansluten till övriga system.
@@ -188,9 +188,29 @@ Patientens åtkomst till information via patientportalen och användarens inlogg
 
 Okända komponenter ska markeras som okända i diagrammet i stället för att fyllas i med antaganden.
 
-Diagrammet ska sparas i redigerbart format och länkas här när det finns.
+**Diagram (uppdaterat 2026-12-10):** MediNovas tillgångs- och systemdiagram (källa: lärarens diagram) visar tillgångarna A01–A16, flödena F1–F10 och zonerna Users (external), DMZ, Internal network, Management network och Organisation. Tillgångarna beskrivs i avsnitt 1.3 och trust boundaries i avsnitt 2.4. Vårt tidigare utkast finns kvar som historik i samma fil.
+
+Se diagrammet här: [Diagram.md](../Diagram-Medinova/Diagram.md)
 
 ### 2.4 Trust boundaries och externa beroenden
+
+#### Gäller nu (uppdaterad 2026-12-11, utifrån MediNovas tillgångs- och systemdiagram)
+
+Utifrån MediNovas tillgångs- och systemdiagram har vi identifierat tre trust boundaries:
+
+- **External** – Internet → DMZ (F1) och Users → Identity provider (F10). Förtroende uppstår först efter autentisering (A06).
+- **Supplier** – IT-leverantör (A02) via Management network (F4) och Microsoft 365 (A07, F3). Delat ansvar.
+- **Internal** – zonerna DMZ, Internal och Management ska hållas isär. Flöden: F2, F4.
+
+Kända externa beroenden: IT-leverantör (A02), Microsoft 365 (A07) och betaltjänst (E-009).
+
+Fullständig beskrivning: [Trust-boundaries.md](../Diagram-Medinova/Trust-boundaries.md). Antaganden och okända punkter finns i A/E/U-loggen.
+
+---
+
+#### Historik: tidigare utkast (workshop, före MediNovas diagram)
+
+*Ersatt av texten ovan. Sparas för att visa hur analysen utvecklats.*
 
 En trust boundary är en analytisk gräns där förtroende eller kontrollförutsättningar förändras. Den behöver inte sammanfalla med en fysisk nätverksgräns.
 
@@ -205,9 +225,6 @@ I vår modell utgår vi från tre typer av trust boundaries som tas upp i worksh
 Detta är analytiska gränser i vår modell, inte bekräftade nätverksgränser eller en verifierad beskrivning av MediNovas arkitektur.
 
 De externa beroenden vi känner till är betaltjänster och den externa IT-leverantören. Vilka andra externa beroenden som är kritiska behöver undersökas.
-MediNovas officiella tillgångs- och systemdiagram (2026-12-10) visar systemets tillgångar (A01–A16) och nätverkszoner, bl.a. *Internet* och *Internal network*. Tillgångarna beskrivs i avsnitt 1.3. Vårt tidigare utkast finns kvar som historik i samma fil.
-
-Se diagrammet här: [Diagram.md](../Diagram-Medinova/Diagram.md)
 
 ## 3. Klientmöte 2026-12-07
 
@@ -252,7 +269,7 @@ Vi dokumenterar fakta, antaganden och informationsluckor i vår separata A/E/U-l
 
 Loggen innehåller källor, verifieringsbehov, prioriteringar och nästa steg.
 
-Se vår [A/E/U-logg](assumptions-evidence-unknowns.md).
+Se vår A/E/U-logg.
 
 Loggen uppdateras när vi får ny information från MediNova.
 
@@ -260,14 +277,7 @@ Viktiga förändringar och slutsatser förs sedan in i Living Document.
 
 ## 5. Threat Analysis
 
-Vi har genomfört en preliminär hotidentifiering med STRIDE utifrån Sophias referensdiagram.
-
-Analysen omfattar åtta möjliga hot mot MediNovas tillgångar, dataflöden och trust boundaries.
-
-Se vår [STRIDE – Hotidentifiering](../Threat-Analysis/medinova-stride-hotidentifiering.md).
-
-**Status:** Preliminär analys. Hoten behöver granskas och utvecklas vidare under Preparation II (vecka 2).
-
+Ej påbörjad – Preparation II.
 
 ## 6. Risk Register
 

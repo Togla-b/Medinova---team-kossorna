@@ -92,6 +92,10 @@ Diagrammet visar även tre typer av trust boundaries: extern miljö, internt nä
 | A-005 | Komponenterna och dataflödena i STRIDE-diagrammet motsvarar MediNovas faktiska IT-miljö. | Asset Diagram – for STRIDE Analysis | Låg | Felaktig systemmodell och säkerhetsanalys | Jämför diagrammet med faktisk system- och nätverksdokumentation |
 | A-006 | MediNova använder AD/Entra ID som identitetsleverantör för autentisering och behörighetshantering. | Referensdiagrammet visar AD/Entra ID | Låg | Felaktig bild av autentisering och åtkomstkontroll | Kontrollera identitetslösning och konfiguration |
 | A-007 | MediNova har en SIEM- eller annan central loggningslösning som samlar in loggar från interna system. | Referensdiagrammet visar Logging & Monitoring (SIEM) | Låg | Bristande förståelse av detekteringsförmåga | Kontrollera loggplattform, loggkällor och övervakning |
+| A-008 | Email & collaboration (A07) är Microsoft 365 och drivs utanför MediNovas nät, trots att diagrammet visar den i Internal network. | E-009, diagrammet (F3) | Medel | Supplier-gränsen hamnar fel | Kontrollera hur e-post och samarbete driftas |
+| A-009 | IT-leverantören har åtkomst till backup via F4. | Diagrammet (F4, A13) | Låg | Leverantörens åtkomst underskattas | Begär behörighetsbeskrivning för backup |
+| A-010 | Interna roller och behörigheter är korrekt tilldelade. | Ingen evidens | Låg | Felaktig åtkomst mellan roller missas | Granska behörighetsmatris och rollfördelning |
+| A-011 | Microsoft 365 levererar identitetstjänster enligt avtal/SLA. | E-009 | Låg | Felaktig bild av tillgänglighet och ansvar | Begär avtal och SLA |
 
 **Status:** Samtliga antaganden är öppna och behöver verifieras.
 
@@ -145,6 +149,7 @@ Att ett personalkonto har komprometterats bevisar inte att det tidigare meddelan
 | U-020 | Vilka loggar finns tillgängliga för att utreda incidenten och hur länge sparas de? | E-010, E-011, E-012 | Hög | Kontrollera loggkällor, lagring och retention |
 | U-021 | Finns samtliga komponenter som visas i referensdiagrammet i MediNovas faktiska IT-miljö? | E-013, A-005 | Normal | Jämför diagrammet med faktisk system- och nätverksdokumentation |
 | U-022 | Vilka externa beroenden är verksamhetskritiska och vad händer om de blir otillgängliga? | E-004, E-007, E-009 | Normal | Kartlägg leverantörer, tjänster och beroenden |
+| U-023 | Vilken data kan IT-leverantören se eller ändra vid privilegierad åtkomst? | A-002, U-004 | Hög | Begär behörighetsbeskrivning och loggar över leverantörsåtkomst |
 
 **Status:** Samtliga informationsluckor är öppna.
 
@@ -217,3 +222,4 @@ Systemmodellen och dataflödesdiagrammet ska också hållas uppdaterade så att 
 | --------- | ----------- |
 | 2026-12-07 | Ursprunglig A/E/U-logg skapad. |
 | 2026-12-10 | Nya uppgifter från MediNova Card, STRIDE Asset Diagram och workshopmaterialet införda. Nya incidentrelaterade informationsluckor tillagda. Befintliga poster och ID:n bevarade. |
+| 2026-12-11 | Trust boundaries utifrån diagrammet: A-008–A-011 och U-023 tillagda. Befintliga poster och ID:n bevarade. |
