@@ -6,7 +6,7 @@ Källa: MediNovas tillgångs- och systemdiagram (lärarens diagram, 2026-12-10),
 Området utanför MediNova med minimal kontroll. Inkluderar internet (A03), patientens enhet och betaltjänsten (E-009).  
 **Kan lita på**: Ingenting före inloggning – vem som helst på internet kan låtsas vara patient. Förtroende uppstår först efter autentisering via identitetstjänsten (**A06**).  
 **Kan inte lita på**: Att patientens enhet är säker eller att användaren är den som den utger sig för att vara. Kommunikation över internet kan utsättas för exempelvis MITM-attacker.  
-**Kontrolleras av**: Patienten själv (innan inloggning).  
+**Kontrolleras av**: Ingen part som MediNova styr. Internet och patientens enhet ligger utanför MediNovas kontroll, och betaltjänsten styrs av sin leverantör.    
 **Flöden som passerar**:  
 - **F1** Internet ↔ Patient portal (A04, DMZ) – användaråtkomst  
 - **F10** Users ↔ Identity provider (A06) – inloggning, MFA, tokens
