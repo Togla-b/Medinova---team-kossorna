@@ -3,7 +3,7 @@
 ### External Trust Boundary
 Området utanför MediNova med minimal kontroll. Inkluderar internet, patientens enhet och betaltjänsten.  
 **Kan lita på**: — (systemet kan inte lita på att patienten initierar flödet korrekt; vem som helst på internet kan låtsas vara patient). Förtroende uppstår först efter autentisering via identitetstjänsten (**A06**).  
-**Kan inte lita på**: Patientens enhet/identitet, MITM-attacker.  
+**Kan inte lita på:** Att patientens enhet är säker eller att användaren är den som den utger sig för att vara. Kommunikation över internet kan utsättas för exempelvis MITM-attacker.  
 **Kontrolleras av**: Patienten själv (innan inloggning).  
 **Flöden som passerar**: **F01** Patient → Portal (inloggning, records request).
 
