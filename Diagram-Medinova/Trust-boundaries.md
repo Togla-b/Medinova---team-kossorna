@@ -26,7 +26,7 @@ Outsourcad drift, molntjänster och identitetshantering.
 Vi gör Management network (A11) till en egen gräns. I diagrammet står det "restricted, higher privileges", och härifrån kan man styra de interna systemen. Kommer någon in här kan de nå patientdata utan att passera fler gränser.  
 **Kan lita på**: Att bara behöriga administratörer når zonen (antagande, inte verifierat).  
 **Kan inte lita på**: Att leverantörens konton och verktyg (RMM) har MFA och loggas.  
-**Kontrolleras av**: MediNova och IT-leverantören, men vi vet inte vem som ansvarar för vad (A-009).  
+**Kontrolleras av**: MediNova och IT-leverantören, men vi vet inte vem som ansvarar för vad (U-004).  
 **Flöden som passerar**:  
 - **F4** Management network (A11) ↔ Internal network – administration
 
@@ -49,6 +49,8 @@ Kliniska arbetsflöden, journaler och internt samarbete inom MediNova.
 | Administrativ personal | Bokning och vårdtjänster (A10) | Journalinnehåll (A08) | Bokning kräver inte medicinsk information |
 | IT-admin / leverantör (A02) | Drift, backup, loggar (A11, A13, A15) | Läsa journalinnehåll | Admin-rättigheter ska inte betyda att man kan läsa journaler |
 
+Rollerna är vårt förslag (antagande A-010), inte verifierade.
+
 ## Gränser för flödena F1 till F10
 
 | Flöde | Från ↔ till | Gräns som passeras | Kommentar |
@@ -70,7 +72,7 @@ Nya okända som vi lägger in i A/E/U-loggen:
 
 ## Diagram med gränserna inritade
 
-Jag har förenklat Medinovas diagram och ritat in gränserna som rutor.
+Jag har förenklat medinovas diagram och ritat in gränserna som rutor.
 
 ```mermaid
 flowchart LR
@@ -80,7 +82,7 @@ flowchart LR
         PAY["Betaltjänst (E-009) ?"]
     end
 
-    subgraph SUP["Supplier Trust Boundary"]
+    subgraph SUP["Supplier Trust Boundary (enligt vår analys, A-008)"]
         A02["Leverantörspersonal (A02)"]
         A07["Email & collaboration / M365 (A07)"]
     end
@@ -99,6 +101,7 @@ flowchart LR
         A08["EHR (A08)"]
         A09["Patient data repository (A09)"]
         A10["Appointment & care (A10)"]
+        A12["Databases (A12)"]
         A13["Backup storage (A13)"]
         A14["Key management (A14)"]
         A15["Logging & monitoring (A15)"]
@@ -107,7 +110,7 @@ flowchart LR
     A01 --> A03
     A03 -->|F1| A04
     A04 --- A05
-    A05 -->|F2| A06
+    A05 -->|F2| INT
     A01 -->|F10| A06
     A06 <-->|F3| A07
     A02 -->|fjärradmin| A11
@@ -116,8 +119,14 @@ flowchart LR
     A09 <-->|F6| A10
     A09 -.->|F7| A15
     A09 -.->|F8| A13
+    A14 -.->|F9| A12
     A14 -.->|F9| A13
     A04 -.->|"?"| PAY
 ```
 
-De streckade pilarna är flöden där vi inte vet vem som har kontrollen. Betaltjänsten har frågetecken eftersom den inte finns med i (Medinovas) diagram.
+De streckade pilarna är flöden där vi inte vet vem som har kontrollen. Betaltjänsten har frågetecken eftersom den inte finns med i lärarens diagram.
+
+## External Entities
+- IT-leverantör (A02)  
+- Microsoft 365 / Email & collaboration (A07)  
+- Betaltjänst (E-009, finns inte i diagrammet; se U-018)
