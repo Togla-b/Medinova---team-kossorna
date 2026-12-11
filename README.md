@@ -18,11 +18,14 @@ Vi agerar säkerhetsteam åt MediNova, en fiktiv svensk specialistvårdgivare me
 ## Struktur
 | Mapp | Innehåll |
 |---|---|
-| [Living-document/](living-document/) | Living Document och A/E/U-logg |
+| [living-document/](living-document/) | Living Document och A/E/U-logg |
+| [Diagram-Medinova/](Diagram-Medinova/) | MediNovas tillgångs- och systemdiagram, trust boundaries och vårt tidigare utkast |
+| [Threat-Analysis/](Threat-Analysis/) | Preliminär hotidentifiering med STRIDE |
+| [Jobbannons-mapp/](Jobbannons-mapp/) | Jobbannonser och rollanalyser, en per person |
 | [Ai/](Ai/) | AI-use logs, en per person |
 | [Team/](Team/) | Working Agreement |
 
-Task board: [Task Board/](https://github.com/users/Togla-b/projects/1)
+Task board: *(länk till GitHub Projects)*
 
 ## Status just nu (vecka 1)
 - [x] Repo, Living Document, A/E/U-logg och AI-use log startade

@@ -2,7 +2,7 @@
 
 ## 1. MediNovas tillgångs- och systemdiagram (2026-12-10)
 
-Officiellt diagram från MediNova som visar systemets tillgångar (A01–A16) och nätverkszoner, bl.a. *Internet* och *Internal network*. Detta diagram gäller. Tillgångarna beskrivs i Living Document, avsnitt 1.3.
+Diagram som visar MediNovas tillgångar (A01–A16), dataflöden (F1–F10) och zonerna Users (external), DMZ, Internal network, Management network och Organisation. Källa: lärarens diagram, 2026-12-10. Detta diagram gäller. Tillgångarna beskrivs i Living Document, avsnitt 1.3, och trust boundaries i [Trust-boundaries.md](Trust-boundaries.md).
 
 ![MediNovas tillgångsdiagram](Medinova-tillgangsdiagram.png)
 
