@@ -18,7 +18,10 @@ Vi agerar säkerhetsteam åt MediNova, en fiktiv svensk specialistvårdgivare me
 ## Struktur
 | Mapp | Innehåll |
 |---|---|
-| [Living-document/](living-document/) | Living Document och A/E/U-logg |
+| [living-document/](living-document/) | Living Document och A/E/U-logg |
+| [Diagram-Medinova/](Diagram-Medinova/) | MediNovas tillgångs- och systemdiagram och vårt tidigare utkast |
+| [Threat-Analysis/](Threat-Analysis/) | Preliminär hotidentifiering med STRIDE |
+| [Jobbannons-mapp/](Jobbannons-mapp/) | Jobbannonser och rollanalyser, en per person |
 | [Ai/](Ai/) | AI-use logs, en per person |
 | [Team/](Team/) | Working Agreement |
 
