@@ -18,7 +18,7 @@ Vi agerar säkerhetsteam åt MediNova, en fiktiv svensk specialistvårdgivare me
 ## Struktur
 | Mapp | Innehåll |
 |---|---|
-| [Living-document/](Living-document/) | Living Document och A/E/U-logg |
+| [Living-document/](living-document/) | Living Document och A/E/U-logg |
 | [Ai/](Ai/) | AI-use logs, en per person |
 | [Team/](Team/) | Working Agreement |
 
