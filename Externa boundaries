@@ -3,9 +3,9 @@
 ### External Trust Boundary
 Området utanför MediNova med minimal kontroll. Inkluderar internet, patientens enhet och betaltjänsten.  
 **Kan lita på**: — (systemet kan inte lita på att patienten initierar flödet korrekt; vem som helst på internet kan låtsas vara patient). Förtroende uppstår först efter autentisering via identitetstjänsten (**A06**).  
-**Kan inte lita på:** Att patientens enhet är säker eller att användaren är den som den utger sig för att vara. Kommunikation över internet kan utsättas för exempelvis MITM-attacker.  
+**Kan inte lita på**: Att patientens enhet är säker eller att användaren är den som den utger sig för att vara. Kommunikation över internet kan utsättas för exempelvis MITM-attacker.  
 **Kontrolleras av**: Patienten själv (innan inloggning).  
-**Flöden som passerar**: **F01** Patient → Portal (inloggning, records request).
+**Flöden som passerar**: **F1** Internet ↔ Patient portal (inloggning, records request)
 
 ### Supplier Trust Boundary (IT-leverantör + Microsoft 365)
 Outsourcad drift, molntjänster och identitetshantering.  
@@ -13,8 +13,8 @@ Outsourcad drift, molntjänster och identitetshantering.
 **Kan inte lita på**: Privileged access, loggning av patientdata, konfiguration.  
 **Kontrolleras av**: Delat ansvar – IT-leverantören och Microsoft 365 hanterar drift och infrastruktur; MediNova styr själv MFA, behörigheter, loggning och avtalskrav.  
 **Flöden som passerar**:  
-- **F02** Portal ↔ Microsoft 365 (autentiseringstoken, e-post) – antagande  
-- **F03** System ↔ IT-leverantör (drift, backup) – antagande
+- **F3** Supplier provider ↔ Email (autentiseringstoken, e-post) – antagande  
+- **F4** Supplier/Admin ↔ Internal network (drift, backup) – antagande
 
 ### Internal Trust Boundary
 Kliniska arbetsflöden, journaler och internt samarbete inom MediNova.  
@@ -26,16 +26,16 @@ Kliniska arbetsflöden, journaler och internt samarbete inom MediNova.
 ---
 
 ## External Entities som ska läggas till
-- IT-leverantör  
-- Microsoft 365  
-- Betaltjänst (antagande – förs in i A/E/U-logg om den inte finns i MediNovas diagram)
+- IT-leverantör (A02)  
+- Microsoft 365 / Email & collaboration (A07)  
+- Betaltjänst (antagande – förs in i A/E/U-logg om den inte finns i diagrammet)
 
 ---
 
 ## A/E/U-poster att lägga till
 - Assumption: Microsoft 365 levererar identitetstjänster enligt SLA (behöver verifieras).  
-- Assumption: Portal kommunicerar med Microsoft 365 för autentisering och e-post (**F02**).  
-- Assumption: IT-leverantören har åtkomst till backup av systemet (**F03**).  
+- Assumption: Portal kommunicerar med Microsoft 365 / Email för autentisering och e-post (**F3**).  
+- Assumption: IT-leverantören har åtkomst till backup av systemet (**F4**).  
 - Assumption: Betaltjänsten ingår i MediNovas system (om ej i diagrammet).  
 - Unknown: Exakt vilken data IT-leverantören kan se eller ändra vid privileged access.  
 - Unknown: Vilken nivå av loggning Microsoft 365 har på patientrelaterad trafik.
